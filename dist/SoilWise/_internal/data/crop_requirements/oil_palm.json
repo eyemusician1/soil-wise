@@ -1,0 +1,485 @@
+{
+  "crop_name": "Oil Palm",
+  "scientific_name": "Elaeis guineensis Jacq.",
+  "seasonal": false,
+  "seasons": null,
+  
+  "climate_requirements": {
+    "annual_precipitation_mm": {
+      "S1_0": {
+        "range": [2000.01, null],
+        "rating": 1.0
+      },
+      "S2": {
+        "range": [1700.0, 2000.0],
+        "rating": 0.85
+      },
+      "S3": {
+        "range": [1450.0, 1699.9],
+        "rating": 0.6
+      },
+      "N1": {
+        "range": [1250.0, 1449.9],
+        "rating": 0.4
+      },
+      "N2": {
+        "range": [null, 1249.9],
+        "rating": 0.25
+      }
+    },
+    
+    "dry_season_months": {
+      "S1_0": {
+        "range": [0.0, 1.0],
+        "rating": 1.0
+      },
+      "S2": {
+        "range": [1.1, 2.0],
+        "rating": 0.85
+      },
+      "S3": {
+        "range": [2.1, 3.0],
+        "rating": 0.6
+      },
+      "N1": {
+        "range": [3.1, 4.0],
+        "rating": 0.4
+      },
+      "N2": {
+        "range": [4.1, null],
+        "rating": 0.25
+      }
+    },
+    
+    "mean_annual_temp_c": {
+      "S1_0": {
+        "range": [25.01, null],
+        "rating": 1.0
+      },
+      "S1": {
+        "range": [22.0, 25.0],
+        "rating": 0.95
+      },
+      "S2": {
+        "range": [20.0, 21.9],
+        "rating": 0.85
+      },
+      "S3": {
+        "range": [18.0, 19.9],
+        "rating": 0.6
+      },
+      "N2": {
+        "range": [null, 17.9],
+        "rating": 0.25
+      }
+    },
+    
+    "mean_annual_max_temp_c": {
+      "S1_0": {
+        "range": [29.01, null],
+        "rating": 1.0
+      },
+      "S2": {
+        "range": [27.0, 29.0],
+        "rating": 0.85
+      },
+      "S3": {
+        "range": [24.0, 26.9],
+        "rating": 0.6
+      },
+      "N1": {
+        "range": [22.0, 23.9],
+        "rating": 0.4
+      },
+      "N2": {
+        "range": [null, 21.9],
+        "rating": 0.25
+      }
+    },
+    
+    "mean_daily_min_temp_coldest_month_c": {
+      "S1_0": {
+        "range": [20.01, null],
+        "rating": 1.0
+      },
+      "S2": {
+        "range": [18.0, 20.0],
+        "rating": 0.85
+      },
+      "S3": {
+        "range": [16.0, 17.9],
+        "rating": 0.6
+      },
+      "N1": {
+        "range": [14.0, 15.9],
+        "rating": 0.4
+      },
+      "N2": {
+        "range": [null, 13.9],
+        "rating": 0.25
+      }
+    },
+    
+    "annual_n_over_N": {
+      "S1_0": {
+        "range": [0.751, null],
+        "rating": 1.0
+      },
+      "S2": {
+        "range": [0.45, 0.75],
+        "rating": 0.85
+      },
+      "S3": {
+        "range": [null, 0.449],
+        "rating": 0.6
+      }
+    }
+  },
+  
+  "topography_requirements": {
+    "slope_pct": {
+      "S1_0": {
+        "range": [0.0, 4.0],
+        "rating": 1.0
+      },
+      "S1": {
+        "range": [4.01, 8.0],
+        "rating": 0.95
+      },
+      "S2": {
+        "range": [8.01, 16.0],
+        "rating": 0.85
+      },
+      "S3": {
+        "range": [16.01, 30.0],
+        "rating": 0.6
+      },
+      "N1": {
+        "range": [30.01, 50.0],
+        "rating": 0.4
+      },
+      "N2_high": {
+        "range": [50.01, null],
+        "rating": 0.25
+      }
+    }
+  },
+  
+  "wetness_requirements": {
+    "flooding": {
+      "S1_0": {
+        "values": ["Fo"],
+        "rating": 1.0
+      },
+      "S1_1": {
+        "values": ["Fo"],
+        "rating": 0.95
+      },
+      "S2_level5": {
+        "values": ["F1"],
+        "rating": 0.85
+      },
+      "S3": {
+        "values": ["F2"],
+        "rating": 0.6
+      },
+      "N2": {
+        "values": ["F3+"],
+        "rating": 0.25
+      }
+    },
+    
+    "drainage": {
+      "S1_0_level4": {
+        "values": ["moderate"],
+        "rating": 1.0
+      },
+      "S1_0_level5": {
+        "values": ["good"],
+        "rating": 0.95
+      },
+      "S2": {
+        "values": ["imperfect"],
+        "rating": 0.85
+      },
+      "S3": {
+        "values": ["poor_aeric"],
+        "rating": 0.6
+      },
+      "N1": {
+        "values": ["poor_drainable"],
+        "rating": 0.4
+      },
+      "N2": {
+        "values": ["poor_not_drainable"],
+        "rating": 0.25
+      }
+    }
+  },
+  
+  "physical_soil_requirements": {
+    "texture": {
+      "S1_0": {
+        "values": ["C>60s", "C<60s", "SiCs"],
+        "rating": 1.0
+      },
+      "S1": {
+        "values": ["SiCL", "Co", "CL", "SC", "L"],
+        "rating": 0.95
+      },
+      "S2": {
+        "values": ["SCL"],
+        "rating": 0.85
+      },
+      "S3": {
+        "values": ["SL", "LfS"],
+        "rating": 0.6
+      },
+      "N2": {
+        "values": ["Cm", "SiCm", "cS", "Ls", "LcS", "S", "fS"],
+        "rating": 0.25
+      }
+    },
+    
+    "coarse_fragments_pct": {
+      "S1_0": {
+        "range": [0.0, 3.0],
+        "rating": 1.0
+      },
+      "S1": {
+        "range": [3.1, 15.0],
+        "rating": 0.95
+      },
+      "S2": {
+        "range": [15.1, 35.0],
+        "rating": 0.85
+      },
+      "S3": {
+        "range": [35.1, 55.0],
+        "rating": 0.6
+      },
+      "N2_high": {
+        "range": [55.1, null],
+        "rating": 0.25
+      }
+    },
+    
+    "soil_depth_cm": {
+      "S1_0": {
+        "range": [150.1, null],
+        "rating": 1.0
+      },
+      "S1": {
+        "range": [100.0, 150.0],
+        "rating": 0.95
+      },
+      "S2": {
+        "range": [50.0, 99.9],
+        "rating": 0.85
+      },
+      "S3": {
+        "range": [25.0, 49.9],
+        "rating": 0.6
+      },
+      "N2": {
+        "range": [null, 24.9],
+        "rating": 0.25
+      }
+    },
+    
+    "caco3_pct": {
+      "S1_0": {
+        "range": [0.0, 0.0],
+        "rating": 1.0
+      },
+      "S1": {
+        "range": [0.1, 1.0],
+        "rating": 0.95
+      },
+      "S2": {
+        "range": [1.1, 5.0],
+        "rating": 0.85
+      },
+      "S3": {
+        "range": [5.1, 10.0],
+        "rating": 0.6
+      },
+      "N2_high": {
+        "range": [10.1, null],
+        "rating": 0.25
+      }
+    },
+    
+    "gypsum_pct": {
+      "S1_0": {
+        "range": [0.0, 0.0],
+        "rating": 1.0
+      },
+      "S1": {
+        "range": [0.1, 0.5],
+        "rating": 0.95
+      },
+      "S2": {
+        "range": [0.6, 2.0],
+        "rating": 0.85
+      },
+      "S3": {
+        "range": [2.1, 3.0],
+        "rating": 0.6
+      },
+      "N2": {
+        "range": [3.1, null],
+        "rating": 0.25
+      }
+    }
+  },
+  
+  "soil_fertility_requirements": {
+    "apparent_cec_cmol_kg_clay": {
+      "S1_0": {
+        "range": [16.1, null],
+        "rating": 1.0
+      },
+      "S1": {
+        "range": [null, 15.9],
+        "rating": 0.95
+      },
+      "S2": {
+        "range": [null, 16.1],
+        "rating": 0.85
+      }
+    },
+    
+    "base_saturation_pct": {
+      "S1_0": {
+        "range": [35.1, null],
+        "rating": 1.0
+      },
+      "S1": {
+        "range": [20.0, 35.0],
+        "rating": 0.95
+      },
+      "S2": {
+        "range": [null, 19.9],
+        "rating": 0.85
+      }
+    },
+    
+    "sum_basic_cations_cmol_kg": {
+      "S1_0": {
+        "range": [5.1, null],
+        "rating": 1.0
+      },
+      "S1": {
+        "range": [3.5, 5.0],
+        "rating": 0.95
+      },
+      "S2": {
+        "range": [2.0, 3.49],
+        "rating": 0.85
+      },
+      "S3": {
+        "range": [null, 1.99],
+        "rating": 0.6
+      }
+    },
+    
+    "ph_h2o": {
+      "S1_0_high": {
+        "range": [5.5, 5.8],
+        "rating": 1.0
+      },
+      "S1_0_low": {
+        "range": [5.9, 6.0],
+        "rating": 1.0
+      },
+      "S1_1_high": {
+        "range": [5.0, 5.4],
+        "rating": 0.95
+      },
+      "S1_1_low": {
+        "range": [6.1, 6.5],
+        "rating": 0.95
+      },
+      "S2_low": {
+        "range": [4.2, 4.9],
+        "rating": 0.85
+      },
+      "S2_high": {
+        "range": [6.6, 7.0],
+        "rating": 0.85
+      },
+      "S3_low": {
+        "range": [3.5, 4.3],
+        "rating": 0.6
+      },
+      "S3_high": {
+        "range": [7.1, 7.5],
+        "rating": 0.6
+      },
+      "N1_low": {
+        "range": [null, 3.4],
+        "rating": 0.4
+      },
+      "N2_high": {
+        "range": [7.6, null],
+        "rating": 0.25
+      }
+    },
+    
+    "organic_carbon_pct": {
+      "S1_0": {
+        "range": [1.3, null],
+        "rating": 1.0
+      },
+      "S2": {
+        "range": [0.8, 1.2],
+        "rating": 0.95
+      },
+      "S3": {
+        "range": [null, 0.7],
+        "rating": 0.85
+      }
+    }
+  },
+  
+  "salinity_alkalinity_requirements": {
+    "ece_ds_m": {
+      "S1_0_high": {
+        "range": [0.0, 1.0],
+        "rating": 1.0
+      },
+      "S1": {
+        "range": [1.1, 2.0],
+        "rating": 0.95
+      },
+      "S2": {
+        "range": [2.1, 3.0],
+        "rating": 0.85
+      },
+      "S3": {
+        "range": [3.1, 4.0],
+        "rating": 0.6
+      },
+      "N1": {
+        "range": [4.1, 8.0],
+        "rating": 0.4
+      },
+      "N2_high": {
+        "range": [8.1, null],
+        "rating": 0.25
+      }
+    }
+  },
+  
+  "notes": "Oil Palm (Elaeis guineensis Jacq.) requirements based on Land Evaluation Book Part 3. Perennial crop with high adaptability to tropical humid climates.",
+  
+  "rating_scale": {
+    "S1_0": 1.0,
+    "S1_1": 0.95,
+    "S2": 0.85,
+    "S3": 0.6,
+    "N1": 0.4,
+    "N2": 0.25
+  }
+}

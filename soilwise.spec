@@ -3,37 +3,58 @@
 block_cipher = None
 
 a = Analysis(
-    ['SoilWise/main.py'],  # IMPORTANT: Entry point is SoilWise/main.py
+    ['SoilWise/main.py'],
     pathex=[],
     binaries=[],
     datas=[
-        # Include all your assets
+        # SoilWise application assets
         ('SoilWise/assets/images/*', 'SoilWise/assets/images'),
+        ('SoilWise/config/*', 'SoilWise/config'),
         
-        # Include database files from root
+        # Database files
         ('database/*', 'database'),
         
-        # Include knowledge base from root
+        # Knowledge base data
         ('knowledge_base/*', 'knowledge_base'),
         
-        # Include data files from root
-        ('data/*', 'data'),
+        # Data files (includes GeoJSON and other data files)
+        ('data/*', 'data'),  # This will include piagapo-zones.geojson
         
-        # Include any JSON/config files in SoilWise
-        ('SoilWise/config/*', 'SoilWise/config'),
+        # Map images at root level
+        ('piagapo-map.png', '.'),
+        
+        # Optional: Other UI images at root (if they exist)
+        # ('Main UI.png', '.'),
+        # ('MAIN UI1.png', '.'),
     ],
     hiddenimports=[
+        # PySide6 modules
         'PySide6.QtCore',
         'PySide6.QtGui',
         'PySide6.QtWidgets',
         'PySide6.QtPrintSupport',
-        'firebase_admin',
-        'geopandas',
-        'pandas',
+        'PySide6.QtCharts',
+        
+        # Database
         'sqlalchemy',
+        'sqlalchemy.ext.declarative',
         'psycopg2',
+        'sqlite3',
+        
+        # Data processing
+        'pandas',
+        'numpy',
+        'geopandas',
         'shapely',
+        'shapely.geometry',
         'fiona',
+        'pyproj',
+        
+        # Additional dependencies
+        'openpyxl',
+        'reportlab',
+        'PIL',
+        'PIL.Image',
     ],
     hookspath=[],
     hooksconfig={},
@@ -43,6 +64,10 @@ a = Analysis(
         'matplotlib',
         'test',
         'unittest',
+        'email',
+        'http',
+        'xmlrpc',
+        'pydoc',
     ],
     win_no_prefer_redirects=False,
     win_private_assemblies=False,
@@ -62,13 +87,13 @@ exe = EXE(
     bootloader_ignore_signals=False,
     strip=False,
     upx=True,
-    console=False,
+    console=False,  # Set to True for debugging if needed
     disable_windowed_traceback=False,
     argv_emulation=False,
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
-    icon='SoilWise/assets/images/sample3.ico',
+    icon='SoilWise/assets/images/SOILWISE.ico',
 )
 
 coll = COLLECT(

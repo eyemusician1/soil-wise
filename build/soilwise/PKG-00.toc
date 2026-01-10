@@ -54,13 +54,13 @@
    'C:\\Users\\ACER '
    'LAPTOP\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_multiprocessing.py',
    'PYSOURCE'),
-  ('pyi_rth_pyside6',
-   'C:\\Users\\ACER '
-   'LAPTOP\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pyside6.py',
-   'PYSOURCE'),
   ('pyi_rth_pyproj',
    'C:\\Users\\ACER '
    'LAPTOP\\AppData\\Roaming\\Python\\Python313\\site-packages\\_pyinstaller_hooks_contrib\\rthooks\\pyi_rth_pyproj.py',
+   'PYSOURCE'),
+  ('pyi_rth_pyside6',
+   'C:\\Users\\ACER '
+   'LAPTOP\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pyside6.py',
    'PYSOURCE'),
   ('main',
    'C:\\Users\\ACER '

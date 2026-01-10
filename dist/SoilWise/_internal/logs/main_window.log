@@ -1,0 +1,19 @@
+2026-01-10 14:24:18 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-10 14:24:20 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-10 14:24:21 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-10 14:24:21 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-10 14:24:23 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 14:24:26 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 14:24:35 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Sweet Potato
+2026-01-10 14:24:35 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 31.53, Classification: S3cf
+2026-01-10 14:24:35 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Sweet Potato)
+2026-01-10 14:24:35 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 14:24:35 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 14:24:36 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 14:24:37 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 14:24:38 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 14:24:39 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-10 14:24:39 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-10 14:24:42 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 14:24:42 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-10 14:24:43 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1

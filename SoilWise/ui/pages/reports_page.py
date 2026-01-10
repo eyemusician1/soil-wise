@@ -7,6 +7,7 @@ from PySide6.QtGui import QFont, QColor, QPainter, QPixmap, QPainterPath, QPolyg
 
 import json
 import os
+import sys
 import numpy as np
 from SoilWise.ui.pages.advanced_reports_page import AdvancedReportsPage
 from database.db_manager import get_database
@@ -85,22 +86,42 @@ class SuitabilityMapWidget(QWidget):
         layout.addWidget(map_container)
 
     def find_file(self, filename: str):
-        """Search for a file in common project locations."""
-        base_dir = os.path.dirname(__file__)
+        """Search for a file in common project locations (PyInstaller compatible)."""
+        import sys
+        
+        # Get the base path (works for both dev and PyInstaller)
+        if getattr(sys, 'frozen', False):
+            # Running as compiled .exe
+            base_path = sys._MEIPASS
+        else:
+            # Running in development
+            base_path = os.path.dirname(__file__)
+        
+        # Possible paths to search
         possible_paths = [
+            # PyInstaller paths
+            os.path.join(base_path, filename),
+            os.path.join(base_path, "data", filename),  # For GeoJSON in data folder
+            
+            # Development paths
             filename,
             os.path.join("data", filename),
             os.path.join("assets", filename),
-            os.path.join(base_dir, filename),
-            os.path.join(base_dir, "..", "..", filename),
-            os.path.join(base_dir, "..", "..", "data", filename),
+            os.path.join(base_path, filename),
+            os.path.join(base_path, "..", "..", filename),
+            os.path.join(base_path, "..", "..", "data", filename),
         ]
+        
         for path in possible_paths:
             if os.path.exists(path):
                 print(f"✅ Found {filename} at: {path}")
                 return path
-        print(f"❌ {filename} not found")
+        
+        print(f"❌ {filename} not found in any location")
+        print(f"   Searched base: {base_path}")
         return None
+
+
 
     def create_choropleth_map(self, base_map_path: str, geojson_path):
         """Create choropleth map with polygon-based coloring."""

@@ -28,6 +28,19 @@ class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
         self.setWindowTitle(APP_NAME)
+
+         #  ADD THIS - Set window icon
+        import sys
+        if getattr(sys, 'frozen', False):
+            base_path = sys._MEIPASS
+        else:
+            base_path = os.path.abspath(".")
+        
+        icon_path = os.path.join(base_path, "SoilWise", "assets", "images", "SOILWISE.ico")
+        if os.path.exists(icon_path):
+            from PySide6.QtGui import QIcon
+            self.setWindowIcon(QIcon(icon_path))
+            
         self.resize(1100, 700)
         self.setMinimumSize(900, 600)
         
@@ -52,7 +65,7 @@ class MainWindow(QMainWindow):
     def set_window_icon(self):
         """Set application window icon for desktop/taskbar"""
         try:
-            logo_path = os.path.join("SoilWise", "assets", "images", "sample2.png")
+            logo_path = os.path.join("SoilWise", "assets", "images", "SOILWISE.png")
             if os.path.exists(logo_path):
                 icon = QIcon(logo_path)
                 self.setWindowIcon(icon)

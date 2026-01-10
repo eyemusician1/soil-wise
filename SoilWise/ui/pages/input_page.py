@@ -173,49 +173,82 @@ class InputPage(QWidget):
         """Initialize enhanced user interface"""
         self.setStyleSheet("background-color: #fafcfa;")
         
-        scroll = QScrollArea()
-        scroll.setWidgetResizable(True)
-        scroll.setFrameShape(QFrame.NoFrame)
-        scroll.setStyleSheet("QScrollArea { border: none; background-color: #fafcfa; }")
-        
+        self.scroll = QScrollArea()
+        self.scroll.setWidgetResizable(True)
+        self.scroll.setFrameShape(QFrame.NoFrame)
+        self.scroll.setStyleSheet("QScrollArea { border: none; background-color: #fafcfa; }")
+
         container = QWidget()
         container.setStyleSheet("background-color: #fafcfa;")
         layout = QVBoxLayout(container)
         layout.setContentsMargins(40, 40, 40, 40)
         layout.setSpacing(24)
-        
+
         # Page header
         header = self.create_header()
         layout.addWidget(header)
-        
+
         # Import/Export card
         layout.addWidget(self.create_import_export_card())
-        
+
         # Crop selection with seasonal support
         layout.addWidget(self.create_crop_selection_group())
-        
+
         # Location group
         layout.addWidget(self.create_location_group())
-        
+
         # Soil properties with subcategories
         layout.addWidget(self.create_soil_properties_group())
-        
+
         # Climate group
         layout.addWidget(self.create_climate_group())
-        
+
         # Action buttons
         layout.addLayout(self.create_action_buttons())
-        
+
         # Analysis section
         layout.addWidget(self.create_analysis_card())
-        
+
         layout.addStretch()
-        
-        scroll.setWidget(container)
-        
+
+        self.scroll.setWidget(container)
+
         main_layout = QVBoxLayout(self)
         main_layout.setContentsMargins(0, 0, 0, 0)
-        main_layout.addWidget(scroll)
+        main_layout.addWidget(self.scroll)
+
+        # --- Scroll event handling for disabling dropdowns ---
+        self._scroll_timer = None
+        self._setup_scroll_handling()
+    def _get_all_comboboxes(self):
+        """Return all QComboBox widgets in the form."""
+        boxes = []
+        for attr in ["crop_input", "season_input", "site_input", "texture_input", "flooding_input", "drainage_input"]:
+            box = getattr(self, attr, None)
+            if box:
+                boxes.append(box)
+        return boxes
+
+    def _set_comboboxes_enabled(self, enabled):
+        for box in self._get_all_comboboxes():
+            box.setEnabled(enabled)
+
+    def _setup_scroll_handling(self):
+        from PySide6.QtCore import QTimer
+        self._scroll_timer = QTimer()
+        self._scroll_timer.setSingleShot(True)
+        self._scroll_timer.timeout.connect(lambda: self._set_comboboxes_enabled(True))
+
+        # Install event filter to catch scroll events
+        self.scroll.viewport().installEventFilter(self)
+
+    def eventFilter(self, obj, event):
+        from PySide6.QtCore import QEvent
+        if obj == self.scroll.viewport():
+            if event.type() in (QEvent.Wheel, QEvent.Scroll, QEvent.MouseMove):
+                self._set_comboboxes_enabled(False)
+                self._scroll_timer.start(350)  # Re-enable after 350ms of no scroll
+        return super().eventFilter(obj, event)
 
     def create_header(self):
         """Create page header"""

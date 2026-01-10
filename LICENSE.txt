@@ -1,0 +1,158 @@
+SOFTWARE LICENSE AGREEMENT AND TERMS OF USE
+SoilWise - Agricultural Soil and Crop Evaluation System
+Version 1.0.0
+
+Copyright (c) 2026 Sayr
+College of Information and Computing Sciences
+Mindanao State University - Main Campus
+
+Developed in partnership with the College of Agriculture
+
+===================================================================
+
+END-USER LICENSE AGREEMENT (EULA)
+
+PLEASE READ THIS LICENSE AGREEMENT CAREFULLY BEFORE USING THIS SOFTWARE.
+
+By installing, copying, or otherwise using SoilWise, you agree to be 
+bound by the terms of this agreement. If you do not agree to the terms 
+of this agreement, do not install or use this software.
+
+===================================================================
+
+1. LICENSE GRANT
+   This software is provided for educational and agricultural research 
+   purposes. You are granted a non-exclusive, non-transferable license 
+   to use this software for agricultural soil and crop evaluation.
+
+2. PERMITTED USE
+   You may use this software for:
+   • Agricultural soil and crop suitability evaluation
+   • Farm planning and agricultural decision-making
+   • Educational and research purposes
+   • Personal and professional agricultural consulting
+   • Installation on multiple computers for personal use
+
+3. RESTRICTIONS
+   You may NOT:
+   • Redistribute, sell, rent, lease, or sublicense this software
+   • Reverse engineer, decompile, or disassemble the software
+   • Remove or alter any copyright notices, trademarks, or labels
+   • Use the software for any illegal or unauthorized purpose
+   • Claim ownership of the software, algorithms, or knowledge base
+
+4. INTELLECTUAL PROPERTY
+   This software and all accompanying materials are the intellectual 
+   property of Cire Bayon-on and Basher Kapampangan from the College of Information and Computing Sciences.
+   All crop suitability algorithms, soil evaluation 
+   methods, and agricultural knowledge base data remain the property 
+   of MSU and the College of Agriculture.
+
+5. ACADEMIC USE AND CITATION
+   If you use this software for academic research or publications, 
+   please cite:
+   
+   Bayon-on, C. (2026). SoilWise: Agricultural Soil and Crop 
+   Evaluation System. College of Information and Computing Sciences, 
+   Mindanao State University. Version 1.0.0.
+
+6. DATA AND PRIVACY
+   • All evaluation data is stored locally on your computer
+   • No personal or evaluation data is transmitted to external servers
+   • You retain full ownership of all soil data and evaluation results
+   • The software may store evaluation history for your reference
+
+7. DISCLAIMER OF WARRANTY
+   THIS SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, 
+   EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED 
+   WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.
+
+   AGRICULTURAL RECOMMENDATIONS: While SoilWise uses established 
+   agricultural science principles and peer-reviewed methodologies, 
+   users should:
+   • Consult with local agricultural extension services
+   • Verify recommendations with soil and crop experts
+   • Consider local climate, weather, and environmental conditions
+   • Use professional agricultural judgment in farm planning
+   • Conduct additional soil testing when necessary
+
+8. LIMITATION OF LIABILITY
+   In no event shall the developers, MSU, or the College of Information 
+   and Computing Sciences be liable for any damages arising from the 
+   use or inability to use this software, including but not limited to:
+   • Crop failures or reduced agricultural yields
+   • Economic losses from agricultural decisions
+   • Data loss or corruption
+   • Computer system damage or malfunction
+
+9. SYSTEM REQUIREMENTS
+   • Operating System: Windows 10 or Windows 11 (64-bit)
+   • Memory: Minimum 4GB RAM (8GB recommended)
+   • Storage: 500MB available disk space
+   • Display: 1024x768 resolution or higher
+   • Internet: Optional (for future updates)
+
+10. TECHNICAL SUPPORT
+    Technical support and inquiries:
+    • Developer: Cire Bayon-on
+    • Institution: College of Information and Computing Sciences, MSU
+    • Email: [your-email@msumain.edu.ph]
+    • Updates may be provided at the discretion of the developer
+
+11. UPDATES AND MODIFICATIONS
+    The developer reserves the right to update, modify, or discontinue 
+    this software at any time. Updates may be provided to improve 
+    functionality, fix bugs, or enhance agricultural evaluation methods.
+
+12. TERMINATION
+    This license is effective until terminated. Your rights under this 
+    license will terminate automatically without notice if you fail to 
+    comply with any term of this agreement.
+
+13. GOVERNING LAW
+    This agreement shall be governed by the laws of the Republic of 
+    the Philippines.
+
+14. ENTIRE AGREEMENT
+    This agreement constitutes the entire agreement between you and 
+    the developer concerning SoilWise and supersedes all prior 
+    agreements and understandings.
+
+===================================================================
+
+ACKNOWLEDGMENTS
+
+This software was developed as part of a capstone project at the 
+College of Information and Computing Sciences, Mindanao State 
+University - Main Campus, in collaboration with the College of 
+Agriculture.
+
+Special thanks to:
+• The College of Agriculture faculty and staff
+• The Soils Section for technical guidance
+• Agricultural extension workers who provided insights
+• Farmers and agricultural stakeholders who contributed knowledge
+
+===================================================================
+
+ACCEPTANCE
+
+BY CLICKING "I ACCEPT" OR BY INSTALLING THIS SOFTWARE, YOU ACKNOWLEDGE 
+THAT YOU HAVE READ THIS AGREEMENT, UNDERSTAND IT, AND AGREE TO BE BOUND 
+BY ITS TERMS AND CONDITIONS.
+
+If you do not agree to these terms, please click "Cancel" and do not 
+install this software.
+
+===================================================================
+
+For questions, support, or feedback, please contact:
+
+Cire Bayon-on, Basher Kapampangan
+College of Information and Computing Sciences
+Mindanao State University - Main Campus
+Marawi City, Philippines
+Email: [bayon-on.cb472@s.msumain.edu.ph]
+
+Last Updated: January 10, 2026
+Version: 1.0.0
