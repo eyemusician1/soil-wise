@@ -330,11 +330,8 @@ class MainWindow(QMainWindow):
         logger.info("Crop Evaluation page created")
 
         # Reports page
-        placeholder_results = {
-            "crop_name": "No crop selected",
-            "lsc": "N",
-            "lsi": 0.0,
-        }
+        # ✅ Initialize with None to show "No reports yet" placeholder
+        placeholder_results = None
         reports_page = ReportsPage(placeholder_results)
         reports_page.new_evaluation_requested.connect(
             self.on_new_evaluation_requested

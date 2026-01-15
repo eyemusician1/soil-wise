@@ -509,11 +509,11 @@
     },
     "soil_depth_cm": {
       "S1_0": {
-        "range": [100.01, null],
+        "range": [100.0, null],
         "rating": 1.0
       },
       "S1_1": {
-        "range": [75.0, 100.0],
+        "range": [75.0, 99.9],
         "rating": 0.95
       },
       "S2": {
@@ -569,25 +569,29 @@
   "soil_fertility_requirements": {
     "apparent_cec_cmol_kg_clay": {
       "S1_0": {
-        "range": [24.01, null],
+        "range": [24.0, null],
         "rating": 1.0
       },
       "S1_1": {
-        "range": [16.0, 24.0],
+        "range": [16.1, 23.9],
         "rating": 0.95
       },
       "S2": {
-        "range": [null, 15.9],
+        "range": [null, 16.0],
         "rating": 0.85
+      },
+      "S3": {
+        "range": [null, 16.0],
+        "rating": 0.6
       }
     },
     "base_saturation_pct": {
       "S1_0": {
-        "range": [80.01, null],
+        "range": [80.0, null],
         "rating": 1.0
       },
       "S1_1": {
-        "range": [50.0, 80.0],
+        "range": [50.0, 79.9],
         "rating": 0.95
       },
       "S2": {
@@ -669,11 +673,11 @@
     },
     "organic_carbon_pct": {
       "S1_0": {
-        "range": [2.01, null],
+        "range": [2.0, null],
         "rating": 1.0
       },
       "S1_1": {
-        "range": [1.2, 2.0],
+        "range": [1.2, 1.9],
         "rating": 0.95
       },
       "S2": {

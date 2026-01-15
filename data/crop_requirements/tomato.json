@@ -76,17 +76,17 @@
     "may_august": {
       "name": "May - August (Wet Season)",
       "climate_requirements": {
-        "precipitation_growing_cycle_mm": {
-          "S1_0": {"range": [500.0, 550.0], "rating": 1.0},
-          "S1_1": {"range": [400.0, 499.9], "rating": 0.95},
+        "annual_precipitation_mm": {
+          "S1_0": {"range": [500.0, 600.0], "rating": 1.0},
+          "S1_1_low": {"range": [400.0, 499.9], "rating": 0.95},
+          "S1_1_high": {"range": [600.1, 700.0], "rating": 0.95},
           "S2_low": {"range": [300.0, 399.9], "rating": 0.85},
-          "S2_high": {"range": [550.1, 700.0], "rating": 0.85},
+          "S2_high": {"range": [700.1, 800.0], "rating": 0.85},
           "S3_low": {"range": [200.0, 299.9], "rating": 0.60},
-          "S3_high": {"range": [700.1, 800.0], "rating": 0.60},
-          "N2_low": {"range": [null, 199.9], "rating": 0.25},
-          "N2_high": {"range": [800.1, null], "rating": 0.25}
+          "S3_high": {"range": [800.1, null], "rating": 0.60},
+          "N2_low": {"range": [null, 199.9], "rating": 0.25}
         },
-        "mean_temp_growing_cycle_c": {
+        "mean_annual_temp_c": {
           "S1_0": {"range": [22.0, 24.0], "rating": 1.0},
           "S1_1": {"range": [20.0, 21.9], "rating": 0.95},
           "S1_2": {"range": [24.1, 26.0], "rating": 0.95},
@@ -132,7 +132,7 @@
           "S3_high": {"range": [9.1, 11.0], "rating": 0.60},
           "N1": {"range": [11.1, null], "rating": 0.40}
         },
-        "relative_humidity_growing_cycle_pct": {
+        "mean_relative_humidity_driest_month_pct": {
           "S1_0": {"range": [45.0, 60.0], "rating": 1.0},
           "S1_1": {"range": [30.0, 44.9], "rating": 0.95},
           "S1_2": {"range": [60.1, 80.0], "rating": 0.95},
@@ -146,17 +146,17 @@
     "september_december": {
       "name": "September - December (Cool Season)",
       "climate_requirements": {
-        "precipitation_growing_cycle_mm": {
-          "S1_0": {"range": [500.0, 550.0], "rating": 1.0},
-          "S1_1": {"range": [400.0, 499.9], "rating": 0.95},
+        "annual_precipitation_mm": {
+          "S1_0": {"range": [500.0, 600.0], "rating": 1.0},
+          "S1_1_low": {"range": [400.0, 499.9], "rating": 0.95},
+          "S1_1_high": {"range": [600.1, 700.0], "rating": 0.95},
           "S2_low": {"range": [300.0, 399.9], "rating": 0.85},
-          "S2_high": {"range": [550.1, 700.0], "rating": 0.85},
+          "S2_high": {"range": [700.1, 800.0], "rating": 0.85},
           "S3_low": {"range": [200.0, 299.9], "rating": 0.60},
-          "S3_high": {"range": [700.1, 800.0], "rating": 0.60},
-          "N2_low": {"range": [null, 199.9], "rating": 0.25},
-          "N2_high": {"range": [800.1, null], "rating": 0.25}
+          "S3_high": {"range": [800.1, null], "rating": 0.60},
+          "N2_low": {"range": [null, 199.9], "rating": 0.25}
         },
-        "mean_temp_growing_cycle_c": {
+        "mean_annual_temp_c": {
           "S1_0": {"range": [22.0, 24.0], "rating": 1.0},
           "S1_1": {"range": [20.0, 21.9], "rating": 0.95},
           "S1_2": {"range": [24.1, 26.0], "rating": 0.95},
@@ -202,7 +202,7 @@
           "S3_high": {"range": [9.1, 11.0], "rating": 0.60},
           "N1": {"range": [11.1, null], "rating": 0.40}
         },
-        "relative_humidity_growing_cycle_pct": {
+        "mean_relative_humidity_driest_month_pct": {
           "S1_0": {"range": [45.0, 60.0], "rating": 1.0},
           "S1_1": {"range": [30.0, 44.9], "rating": 0.95},
           "S1_2": {"range": [60.1, 80.0], "rating": 0.95},
@@ -299,8 +299,8 @@
   "soil_fertility_requirements": {
     "apparent_cec_cmol_kg_clay": {
       "S1_0": {"range": [24.1, null], "rating": 1.0},
-      "S1_1": {"range": [16.0, 24.0], "rating": 0.95},
-      "S2": {"range": [null, 15.9], "rating": 0.85}
+      "S1_1": {"range": [16.1, 24.0], "rating": 0.95},
+      "S2": {"range": [null, 16.0], "rating": 0.85}
     },
     "base_saturation_pct": {
       "S1_0": {"range": [50.1, null], "rating": 1.0},

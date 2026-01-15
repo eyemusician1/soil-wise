@@ -183,7 +183,7 @@ if not exist "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" (
     goto :SKIP_INSTALLER
 )
 
-"C:\Program Files (x86)\Inno Setup 6\ISCC.exe" soilwise-installer.iss
+"C:\Program Files (x86)\Inno Setup 6\ISCC.exe" "soilwise-installer.iss"
 
 if errorlevel 1 (
     color 0E

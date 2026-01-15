@@ -272,15 +272,15 @@
         "rating": 1.0
       },
       "S1": {
-        "range": [16.0, 23.9],
+        "range": [16.1, 23.9],
         "rating": 0.95
       },
       "S2": {
-        "range": [null, 15.9],
+        "range": [null, 16.0],
         "rating": 0.85
       },
       "S3": {
-        "range": [null, 16.1],
+        "range": [null, 16.0],
         "rating": 0.6
       }
     },

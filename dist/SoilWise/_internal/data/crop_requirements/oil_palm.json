@@ -10,17 +10,17 @@
         "range": [2000.01, null],
         "rating": 1.0
       },
-      "S2": {
+      "S1": {
         "range": [1700.0, 2000.0],
+        "rating": 0.95
+      },
+      "S2": {
+        "range": [1450.0, 1699.9],
         "rating": 0.85
       },
       "S3": {
-        "range": [1450.0, 1699.9],
-        "rating": 0.6
-      },
-      "N1": {
         "range": [1250.0, 1449.9],
-        "rating": 0.4
+        "rating": 0.6
       },
       "N2": {
         "range": [null, 1249.9],
@@ -341,11 +341,11 @@
         "rating": 1.0
       },
       "S1": {
-        "range": [null, 15.9],
+        "range": [null, 16.0],
         "rating": 0.95
       },
       "S2": {
-        "range": [null, 16.1],
+        "range": [null, 16.0],
         "rating": 0.85
       }
     },

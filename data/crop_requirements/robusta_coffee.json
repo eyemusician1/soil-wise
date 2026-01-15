@@ -137,13 +137,13 @@
   },
   "soil_fertility_requirements": {
     "apparent_cec_cmol_kg_clay": {
-      "S1_0": {"range": [16.01, null], "rating": 1.0},
-      "S1_1": {"range": [null, 15.9], "rating": 0.95},
-      "S2": {"range": [null, 16.1], "rating": 0.85}
+      "S1_0": {"range": [16.1, null], "rating": 1.0},
+      "S1_1": {"range": [null, 16.0], "rating": 0.95},
+      "S2": {"range": [null, 16.0], "rating": 0.85}
     },
     "base_saturation_pct": {
-      "S1_0": {"range": [35.01, null], "rating": 1.0},
-      "S1_1": {"range": [20.0, 35.0], "rating": 0.95},
+      "S1_0": {"range": [35.0, null], "rating": 1.0},
+      "S1_1": {"range": [20.0, 34.9], "rating": 0.95},
       "S2": {"range": [null, 19.9], "rating": 0.85}
     },
     "sum_basic_cations_cmol_kg": {
@@ -165,8 +165,8 @@
       "N2": {"range": [7.1, null], "rating": 0.25}
     },
     "organic_carbon_pct": {
-      "S1_0": {"range": [1.6, null], "rating": 1.0},
-      "S1_1": {"range": [0.8, 1.5], "rating": 0.95},
+      "S1_0": {"range": [1.5, null], "rating": 1.0},
+      "S1_1": {"range": [0.8, 1.4], "rating": 0.95},
       "S2": {"range": [null, 0.7], "rating": 0.85}
     }
   },

@@ -152,9 +152,9 @@
   "soil_fertility_requirements": {
     "apparent_cec_cmol_kg_clay": {
       "S1_0": {"range": [24.0, null], "rating": 1.0},
-      "S1_1": {"range": [16.0, 23.9], "rating": 0.95},
-      "S3": {"range": [null, 15.9], "rating": 0.85},
-      "N1": {"range": [null, 16.1], "rating": 0.6}
+      "S1_1": {"range": [16.1, 23.9], "rating": 0.95},
+      "S3": {"range": [null, 16.0], "rating": 0.85},
+      "N1": {"range": [null, 16.0], "rating": 0.6}
     },
     "base_saturation_pct": {
       "S1_0": {"range": [50.0, null], "rating": 1.0},

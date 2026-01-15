@@ -30,33 +30,60 @@ class RulesEngine:
     
     def __init__(self):
         self.crop_rules = CropRules()
+        self.current_clay_activity = None
         logger.info("="*80)
         logger.info("RulesEngine initialized - CORRECTED FORMULA VERSION + SEASONAL SUPPORT")
         logger.info("Formula: LSI = Rmin Ã— âˆš(product of ALL ratings) Ã— 100")
         logger.info("="*80)
     
     def get_parameter_rating(
-        self,
-        crop_name: str,
-        category: str,
-        parameter: str,
-        value: float,
-        season: Optional[str] = None
-    ) -> Tuple[float, str, str]:
+    self,
+    crop_name: str,
+    category: str,
+    parameter: str,
+    value: float,
+    season: Optional[str] = None
+) -> Tuple[float, str, str]:
         """Get rating for a specific parameter value."""
         
         # Special handling for slope
         if parameter == "slope_pct":
             return self._get_slope_rating(crop_name, value)
         
-        # âœ… FIXED: Pass season parameter to get_parameter_requirement
+        # Special handling for CEC at boundary value of 16
+        if parameter == "apparent_cec_cmol_kg_clay" and value == 16.0:
+            # Define special cases for Oil Palm and Robusta Coffee
+            special_crops = ["Oil Palm", "Robusta Coffee"]
+            
+            if self.current_clay_activity == 'low':
+                # Low activity (1:1 clays - Kaolinite) → poor retention
+                if crop_name in special_crops:
+                    logger.debug(f"  ⚠️ {crop_name}: CEC=16 with LOW activity → S2 (0.85)")
+                    return (0.85, "S2", self._get_subclass_code(category))
+                else:
+                    logger.debug(f"  ⚠️ CEC=16 with LOW activity → S3 (0.60)")
+                    return (0.60, "S3", self._get_subclass_code(category))
+            
+            elif self.current_clay_activity == 'high':
+                # High activity (2:1 clays - Montmorillonite) → better retention
+                if crop_name in special_crops:
+                    logger.debug(f"  ⚠️ {crop_name}: CEC=16 with HIGH activity → S1 (0.95)")
+                    return (0.95, "S1", self._get_subclass_code(category))
+                else:
+                    logger.debug(f"  ⚠️ CEC=16 with HIGH activity → S2 (0.85)")
+                    return (0.85, "S2", self._get_subclass_code(category))
+            
+            # If unknown, log warning and continue to normal evaluation
+            logger.warning(f"  ⚠️ CEC=16 but clay activity unknown for {crop_name}")
+        
+        # ✅ FIXED: Pass season parameter to get_parameter_requirement
         requirements = self.crop_rules.get_parameter_requirement(
             crop_name, category, parameter, season=season
         )
         
         if not requirements:
             logger.warning(
-                f"âš ï¸  No requirements for {parameter} in {category}. "
+                f"⚠️ No requirements for {parameter} in {category}. "
                 f"Defaulting to S1 (1.0)"
             )
             return (1.0, "S1", self._get_subclass_code(category))
@@ -76,7 +103,7 @@ class RulesEngine:
                     rating = spec["rating"]
                     classification = self._get_classification_from_key(classification_key)
                     logger.debug(
-                        f"  âœ“ {parameter} = {value} â†’ {classification} "
+                        f"  ✓ {parameter} = {value} → {classification} "
                         f"(rating: {rating:.4f}, range: [{min_val}, {max_val}])"
                     )
                     return (rating, classification, subclass)
@@ -87,13 +114,13 @@ class RulesEngine:
                     rating = spec["rating"]
                     classification = self._get_classification_from_key(classification_key)
                     logger.debug(
-                        f"  âœ“ {parameter} = '{value_str}' â†’ {classification} "
+                        f"  ✓ {parameter} = '{value_str}' → {classification} "
                         f"(rating: {rating:.4f})"
                     )
                     return (rating, classification, subclass)
         
         logger.warning(
-            f"  âœ— No match for {parameter} = {value}. Defaulting to S1 (1.0)"
+            f"  ✗ No match for {parameter} = {value}. Defaulting to S1 (1.0)"
         )
         return (1.0, "S1", subclass)
 
@@ -317,6 +344,10 @@ class RulesEngine:
         logger.info(f"Input parameters: {len(soil_data)}")
         
         parameter_ratings = {}
+
+        self.current_clay_activity = soil_data.get('clay_activity', 'unknown')
+        if self.current_clay_activity != 'unknown':
+            logger.debug(f"  🧱 Clay activity: {self.current_clay_activity}")
         
         parameter_mapping = {
             "temperature": ("climate_requirements", "mean_annual_temp_c"),

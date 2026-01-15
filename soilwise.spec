@@ -17,15 +17,12 @@ a = Analysis(
         # Knowledge base data
         ('knowledge_base/*', 'knowledge_base'),
         
-        # Data files (includes GeoJSON and other data files)
-        ('data/*', 'data'),  # This will include piagapo-zones.geojson
-        
-        # Map images at root level
+        # CRITICAL: Map and GeoJSON files at root level for easy access
         ('piagapo-map.png', '.'),
+        ('data/piagapo-zones.geojson', '.'),
         
-        # Optional: Other UI images at root (if they exist)
-        # ('Main UI.png', '.'),
-        # ('MAIN UI1.png', '.'),
+        # Other data files
+        ('data/*', 'data'),
     ],
     hiddenimports=[
         # PySide6 modules
@@ -87,7 +84,7 @@ exe = EXE(
     bootloader_ignore_signals=False,
     strip=False,
     upx=True,
-    console=False,  # Set to True for debugging if needed
+    console=False,  # TEMPORARILY TRUE FOR DEBUGGING - Change to False later
     disable_windowed_traceback=False,
     argv_emulation=False,
     target_arch=None,

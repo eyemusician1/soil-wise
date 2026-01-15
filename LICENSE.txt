@@ -43,7 +43,7 @@ of this agreement, do not install or use this software.
 
 4. INTELLECTUAL PROPERTY
    This software and all accompanying materials are the intellectual 
-   property of Cire Bayon-on and Basher Kapampangan from the College of Information and Computing Sciences.
+   property of Sayr and Bash from the College of Information and Computing Sciences.
    All crop suitability algorithms, soil evaluation 
    methods, and agricultural knowledge base data remain the property 
    of MSU and the College of Agriculture.
@@ -94,9 +94,9 @@ of this agreement, do not install or use this software.
 
 10. TECHNICAL SUPPORT
     Technical support and inquiries:
-    • Developer: Cire Bayon-on
+    • Developer: Sayr
     • Institution: College of Information and Computing Sciences, MSU
-    • Email: [your-email@msumain.edu.ph]
+    • Email: [bayon-on.cb472@s.msumain.edu.ph]
     • Updates may be provided at the discretion of the developer
 
 11. UPDATES AND MODIFICATIONS
@@ -130,8 +130,8 @@ Agriculture.
 Special thanks to:
 • The College of Agriculture faculty and staff
 • The Soils Section for technical guidance
-• Agricultural extension workers who provided insights
-• Farmers and agricultural stakeholders who contributed knowledge
+• Sir Edgel Escomen for the provided insights and the flow
+• Students and agricultural stakeholders who contributed knowledge
 
 ===================================================================
 
@@ -148,11 +148,11 @@ install this software.
 
 For questions, support, or feedback, please contact:
 
-Cire Bayon-on, Basher Kapampangan
+Sayr
 College of Information and Computing Sciences
 Mindanao State University - Main Campus
 Marawi City, Philippines
 Email: [bayon-on.cb472@s.msumain.edu.ph]
 
-Last Updated: January 10, 2026
+Last Updated: January 11, 2026
 Version: 1.0.0

@@ -239,6 +239,378 @@ class EnhancedActionButton(QPushButton):
         shadow.setYOffset(8)
         shadow.setColor(QColor(0, 0, 0, 25))
         self.setGraphicsEffect(shadow)
+    
+class UserGuideDialog(QWidget):
+    """Clean and simple user guide dialog"""
+
+    def __init__(self, parent=None):
+        super().__init__(parent)
+        self.setWindowTitle("SoilWise User Guide")
+        self.setWindowFlags(Qt.Window | Qt.WindowCloseButtonHint)
+        self.setMinimumSize(900, 700)
+        self.init_ui()
+
+    def init_ui(self):
+        """Initialize the user guide interface"""
+        layout = QVBoxLayout(self)
+        layout.setContentsMargins(0, 0, 0, 0)
+        layout.setSpacing(0)
+
+        # Header section
+        header = self.create_header()
+        layout.addWidget(header)
+
+        # Content area with scroll
+        scroll = QScrollArea()
+        scroll.setWidgetResizable(True)
+        scroll.setFrameShape(QFrame.NoFrame)
+        scroll.setStyleSheet("QScrollArea { background: #fafcfa; border: none; }")
+
+        content = QWidget()
+        content.setStyleSheet("background: #fafcfa;")
+        content_layout = QVBoxLayout(content)
+        content_layout.setContentsMargins(40, 40, 40, 40)
+        content_layout.setSpacing(30)
+
+        # Add guide sections
+        content_layout.addWidget(self.create_step_section(
+            "1", "Enter Soil Data/Import from Excel",
+            "Start by entering your soil parameters including pH, texture, drainage, and other physical and chemical properties.",
+            [
+                "Navigate to 'Soil Data Input' page",
+                "Select your target crop from the dropdown",
+                "Fill in all required soil parameters",
+                "For seasonal crops, select the growing season",
+                "Click 'Save Data' to store your inputs",
+
+                "You can also use the import",
+                "Before you can import, download the template first and fill up in Excel",
+                "Then after filling up the form, save it and import it from there"
+            ]
+        ))
+
+        content_layout.addWidget(self.create_step_section(
+            "2", "Run Crop Evaluation",
+            "Evaluate how suitable your soil is for the selected crop using our advanced suitability analysis.",
+            [
+                "After entering soil data, click 'Run Analysis'",
+                "System evaluates soil against crop requirements",
+                "Review the Land Suitability Index (LSI)",
+                "Check classification: S1 (Highly Suitable) to N (Not Suitable)",
+                "Identify limiting factors affecting suitability"
+            ]
+        ))
+
+        content_layout.addWidget(self.create_step_section(
+            "3", "View Results",
+            "Analyze detailed evaluation results with visual charts and recommendations.",
+            [
+                "View suitability classification and LSI score",
+                "See parameter-by-parameter breakdown",
+                "Identify which factors limit crop growth",
+                "Review radar charts showing parameter ratings",
+                "Get recommendations for soil improvement"
+            ]
+        ))
+
+        content_layout.addWidget(self.create_step_section(
+            "4", "Generate Reports",
+            "Create professional PDF reports for documentation and sharing.",
+            [
+                "Navigate to 'Reports' page",
+                "Select from your evaluation history",
+                "Click 'Generate Excel Report'",
+                "Report includes all evaluation details",
+                "Save or print for stakeholders"
+            ]
+        ))
+
+        content_layout.addWidget(self.create_step_section(
+            "5", "View History",
+            "Access your past evaluations and compare results over time.",
+            [
+                "Go to 'Evaluation History' page",
+                "Browse all previous evaluations",
+                "Filter by crop, date, or classification",
+                "Delete outdated records if needed",
+                "Export data to Excel for further analysis"
+            ]
+        ))
+
+        # Tips section
+        content_layout.addWidget(self.create_tips_section())
+
+        content_layout.addStretch()
+
+        scroll.setWidget(content)
+        layout.addWidget(scroll)
+
+        # Footer with close button
+        footer = self.create_footer()
+        layout.addWidget(footer)
+
+    def create_header(self):
+       
+        header = QFrame()
+        header.setFixedHeight(140)
+        header.setStyleSheet("""
+            QFrame {
+                background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                    stop:0 #5a9d5e, stop:1 #7fbc83);
+                border: none;
+            }
+        """)
+        
+        layout = QVBoxLayout(header)
+        layout.setContentsMargins(50, 0, 50, 0)
+        layout.setSpacing(10)
+        layout.setAlignment(Qt.AlignVCenter)  # Center content vertically
+        
+        # Title
+        title = QLabel("SoilWise User Guide")
+        title.setStyleSheet("""
+            color: white;
+            font-size: 36px;
+            font-weight: 900;
+            letter-spacing: -0.8px;
+        """)
+        title.setAlignment(Qt.AlignLeft | Qt.AlignVCenter)
+        
+        # Subtitle
+        subtitle = QLabel("Learn how to use SoilWise for crop suitability evaluation")
+        subtitle.setStyleSheet("""
+            color: rgba(255, 255, 255, 0.95);
+            font-size: 16px;
+            font-weight: 500;
+            letter-spacing: 0.2px;
+        """)
+        subtitle.setAlignment(Qt.AlignLeft | Qt.AlignVCenter)
+        
+        layout.addWidget(title)
+        layout.addWidget(subtitle)
+        
+        return header
+
+
+    def create_step_section(self, number, title, description, steps):
+        """Create a step section card - borderless, clean"""
+        card = QFrame()
+        # REMOVED BORDER - clean background only
+        card.setStyleSheet("""
+            QFrame {
+                background: white;
+                border-radius: 12px;
+                border: none;
+            }
+        """)
+
+        shadow = QGraphicsDropShadowEffect()
+        shadow.setBlurRadius(20)
+        shadow.setXOffset(0)
+        shadow.setYOffset(6)
+        shadow.setColor(QColor(0, 0, 0, 10))
+        card.setGraphicsEffect(shadow)
+
+        layout = QVBoxLayout(card)
+        layout.setContentsMargins(32, 28, 32, 28)
+        layout.setSpacing(16)
+
+        # Header with number badge
+        header_layout = QHBoxLayout()
+        header_layout.setSpacing(16)
+
+        # Number badge - clean circle
+        badge = QLabel(number)
+        badge.setFixedSize(50, 50)
+        badge.setAlignment(Qt.AlignCenter)
+        badge.setStyleSheet("""
+            background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                stop:0 #5a9d5e, stop:1 #7fbc83);
+            color: white;
+            font-size: 24px;
+            font-weight: 900;
+            border-radius: 25px;
+        """)
+
+        # Title and description
+        text_layout = QVBoxLayout()
+        text_layout.setSpacing(6)
+
+        title_label = QLabel(title)
+        title_label.setStyleSheet("""
+            color: #1e293b;
+            font-size: 22px;
+            font-weight: 800;
+        """)
+
+        desc_label = QLabel(description)
+        desc_label.setWordWrap(True)
+        desc_label.setStyleSheet("""
+            color: #64748b;
+            font-size: 14px;
+            font-weight: 500;
+            line-height: 22px;
+        """)
+
+        text_layout.addWidget(title_label)
+        text_layout.addWidget(desc_label)
+
+        header_layout.addWidget(badge)
+        header_layout.addLayout(text_layout, 1)
+
+        layout.addLayout(header_layout)
+
+        # Subtle divider
+        divider = QFrame()
+        divider.setFixedHeight(1)
+        divider.setStyleSheet("background: #f0f0f0;")
+        layout.addWidget(divider)
+
+        # Steps list
+        for step in steps:
+            step_widget = self.create_step_item(step)
+            layout.addWidget(step_widget)
+
+        return card
+
+    def create_step_item(self, text):
+        """Create a single step item - simple bullet"""
+        container = QWidget()
+        container.setStyleSheet("background: transparent;")
+
+        layout = QHBoxLayout(container)
+        layout.setContentsMargins(0, 0, 0, 0)
+        layout.setSpacing(12)
+
+        # Simple bullet point - no emoji
+        bullet = QLabel("•")
+        bullet.setStyleSheet("""
+            color: #5a9d5e;
+            font-size: 20px;
+            font-weight: 700;
+        """)
+        bullet.setFixedWidth(20)
+
+        # Step text
+        label = QLabel(text)
+        label.setWordWrap(True)
+        label.setStyleSheet("""
+            color: #334155;
+            font-size: 14px;
+            font-weight: 500;
+            line-height: 24px;
+        """)
+
+        layout.addWidget(bullet)
+        layout.addWidget(label, 1)
+
+        return container
+
+    def create_tips_section(self):
+        """Create tips section - clean yellow background"""
+        card = QFrame()
+        # REMOVED BORDER
+        card.setStyleSheet("""
+            QFrame {
+                background: #fffbf0;
+                border-radius: 12px;
+                border: none;
+            }
+        """)
+
+        shadow = QGraphicsDropShadowEffect()
+        shadow.setBlurRadius(20)
+        shadow.setXOffset(0)
+        shadow.setYOffset(6)
+        shadow.setColor(QColor(0, 0, 0, 10))
+        card.setGraphicsEffect(shadow)
+
+        layout = QVBoxLayout(card)
+        layout.setContentsMargins(32, 28, 32, 28)
+        layout.setSpacing(16)
+
+        # Header - no emoji
+        header = QLabel("Tips & Best Practices")
+        header.setStyleSheet("""
+            color: #7d5a00;
+            font-size: 22px;
+            font-weight: 800;
+        """)
+        layout.addWidget(header)
+
+        # Tips
+        tips = [
+            "Always select the correct season for seasonal crops (Tomato, Cabbage, Maize, etc.)",
+            "Ensure all soil parameters are accurately measured for reliable results",
+            "Save your data before running evaluations to track changes over time",
+            "Review limiting factors to understand what improvements are needed",
+            "Generate PDF reports for sharing with agricultural extension workers"
+        ]
+
+        for tip in tips:
+            tip_widget = QWidget()
+            tip_layout = QHBoxLayout(tip_widget)
+            tip_layout.setContentsMargins(0, 0, 0, 0)
+            tip_layout.setSpacing(12)
+
+            # Simple bullet - no emoji
+            icon = QLabel("•")
+            icon.setStyleSheet("color: #7d5a00; font-size: 16px; font-weight: 700;")
+            icon.setFixedWidth(20)
+
+            text = QLabel(tip)
+            text.setWordWrap(True)
+            text.setStyleSheet("""
+                color: #5d4300;
+                font-size: 14px;
+                font-weight: 500;
+                line-height: 22px;
+            """)
+
+            tip_layout.addWidget(icon)
+            tip_layout.addWidget(text, 1)
+
+            layout.addWidget(tip_widget)
+
+        return card
+
+    def create_footer(self):
+        """Create footer with close button"""
+        footer = QFrame()
+        footer.setFixedHeight(80)
+        footer.setStyleSheet("QFrame { background: white; border-top: 1px solid #f0f0f0; }")
+
+        layout = QHBoxLayout(footer)
+        layout.setContentsMargins(40, 20, 40, 20)
+
+        layout.addStretch()
+
+        close_btn = QPushButton("Got it!")
+        close_btn.setCursor(Qt.PointingHandCursor)
+        close_btn.setFixedSize(140, 44)
+        close_btn.setStyleSheet("""
+            QPushButton {
+                background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                    stop:0 #5a9d5e, stop:1 #7fbc83);
+                color: white;
+                border: none;
+                border-radius: 22px;
+                font-size: 15px;
+                font-weight: 700;
+            }
+            QPushButton:hover {
+                background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                    stop:0 #4a8c4d, stop:1 #6eb172);
+            }
+            QPushButton:pressed {
+                background: #3a7c3d;
+            }
+        """)
+        close_btn.clicked.connect(self.close)
+
+        layout.addWidget(close_btn)
+
+        return footer   
 
 
 class HomePage(QWidget):
@@ -249,6 +621,11 @@ class HomePage(QWidget):
     navigate_to_evaluation = Signal()
     navigate_to_reports = Signal()
     navigate_to_knowledge = Signal()
+
+    def show_user_guide(self):
+        """Show the user guide dialog"""
+        guide = UserGuideDialog(self)
+        guide.show()
     
     def __init__(self, parent=None):
         super().__init__(parent)
@@ -470,6 +847,9 @@ class HomePage(QWidget):
                 background: rgba(255, 255, 255, 0.18);
             }
         """)
+
+        action_button.clicked.connect(self.show_user_guide)
+
         
         button_shadow = QGraphicsDropShadowEffect()
         button_shadow.setBlurRadius(20)

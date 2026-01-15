@@ -119,9 +119,9 @@
   "soil_fertility_requirements": {
     "apparent_cec_cmol_kg_clay": {
       "S1_0": {"range": [24.0, null], "rating": 1.0},
-      "S1_1": {"range": [16, 23.9], "rating": 0.95},
-      "S2": {"range": [null, 15.9], "rating": 0.85},
-      "S3": {"range": [null, 16.1], "rating": 0.60}
+      "S1_1": {"range": [16.1, 23.9], "rating": 0.95},
+      "S2": {"range": [null, 16.0], "rating": 0.85},
+      "S3": {"range": [null, 16.0], "rating": 0.60}
     },
     "base_saturation_pct": {
       "S1_0": {"range": [50.0, null], "rating": 1.0},
@@ -131,7 +131,7 @@
     },
     "sum_basic_cations_cmol_kg": {
       "S1_0": {"range": [6.5, null], "rating": 1.0},
-      "S1_1": {"range": [4, 6.4], "rating": 0.95},
+      "S1_1": {"range": [4.0, 6.4], "rating": 0.95},
       "S2": {"range": [2.8, 3.9], "rating": 0.85}
     },
     "ph_h2o": {

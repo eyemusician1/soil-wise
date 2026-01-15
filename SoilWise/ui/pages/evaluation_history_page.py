@@ -80,35 +80,6 @@ class EvaluationHistoryPage(QWidget):
         title_container.addWidget(title)
         title_container.addWidget(subtitle)
 
-        # Export button
-        btn_export = QPushButton("Export to CSV")
-        btn_export.setFixedHeight(40)
-        btn_export.setFixedWidth(140)
-        btn_export.setCursor(Qt.PointingHandCursor)
-        btn_export.setStyleSheet('''
-            QPushButton {
-                background: #7d9d7f;
-                color: white;
-                border: none;
-                border-radius: 6px;
-                padding: 0px 20px;
-                font-size: 13px;
-                font-weight: 600;
-            }
-            QPushButton:hover {
-                background: #8ab08c;
-            }
-            QPushButton:pressed {
-                background: #6b8a6d;
-            }
-        ''')
-        btn_export.clicked.connect(self.export_to_csv)
-
-        header_layout.addLayout(title_container)
-        header_layout.addStretch()
-        header_layout.addWidget(btn_export)
-
-        layout.addLayout(header_layout)
 
         # Statistics section
         stats_layout = self.create_statistics_section()
@@ -617,40 +588,19 @@ class EvaluationHistoryPage(QWidget):
             self.table.setRowHeight(row_idx, 70)
 
     def create_action_buttons(self, eval_data):
-        """Create action buttons for each row - IMPROVED STYLING"""
+        
         widget = QWidget()
-        widget.setStyleSheet("background: transparent;")  # Ensure transparent background
+        widget.setStyleSheet("background: transparent;")
+        
         layout = QHBoxLayout(widget)
         layout.setContentsMargins(12, 8, 12, 8)
         layout.setSpacing(8)
-
-        # View button - Professional green matching SoilWise theme
-        btn_view = QPushButton("View")
-        btn_view.setFixedSize(70, 32)
-        btn_view.setCursor(Qt.PointingHandCursor)
-        btn_view.setStyleSheet('''
-            QPushButton {
-                background: #7d9d7f;
-                color: white;
-                border: none;
-                border-radius: 5px;
-                font-size: 12px;
-                font-weight: 600;
-            }
-            QPushButton:hover {
-                background: #8ab08c;
-            }
-            QPushButton:pressed {
-                background: #6b8a6d;
-            }
-        ''')
-        btn_view.clicked.connect(lambda: self.view_evaluation(eval_data))
-
-        # Delete button - Professional red/gray
+        
+        # Delete button only
         btn_delete = QPushButton("Delete")
-        btn_delete.setFixedSize(70, 32)
+        btn_delete.setFixedSize(80, 32)  # Slightly wider
         btn_delete.setCursor(Qt.PointingHandCursor)
-        btn_delete.setStyleSheet('''
+        btn_delete.setStyleSheet("""
             QPushButton {
                 background: white;
                 color: #dc2626;
@@ -666,14 +616,14 @@ class EvaluationHistoryPage(QWidget):
             QPushButton:pressed {
                 background: #fee2e2;
             }
-        ''')
+        """)
         btn_delete.clicked.connect(lambda: self.delete_evaluation(eval_data))
-
-        layout.addWidget(btn_view)
+        
         layout.addWidget(btn_delete)
-        layout.addStretch()
-
+        layout.addStretch()  # Align left
+        
         return widget
+
 
     def apply_filters(self):
         """Apply search and filter to data"""

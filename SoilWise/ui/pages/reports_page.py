@@ -2,12 +2,11 @@ from PySide6.QtWidgets import (
     QWidget, QVBoxLayout, QHBoxLayout, QLabel, QScrollArea,
     QFrame, QPushButton
 )
-from PySide6.QtCore import Qt, QPointF, Signal
+from PySide6.QtCore import Qt, QPointF, Signal, QRect
 from PySide6.QtGui import QFont, QColor, QPainter, QPixmap, QPainterPath, QPolygonF, QPen
 
 import json
 import os
-import sys
 import numpy as np
 from SoilWise.ui.pages.advanced_reports_page import AdvancedReportsPage
 from database.db_manager import get_database
@@ -86,43 +85,50 @@ class SuitabilityMapWidget(QWidget):
         layout.addWidget(map_container)
 
     def find_file(self, filename: str):
-        """Search for a file in common project locations (PyInstaller compatible)."""
+        """Search for a file in common project locations, including PyInstaller bundle."""
         import sys
         
-        # Get the base path (works for both dev and PyInstaller)
+        # Get the base directory where the executable is running
         if getattr(sys, 'frozen', False):
-            # Running as compiled .exe
-            base_path = sys._MEIPASS
+            # Running as compiled executable
+            if hasattr(sys, '_MEIPASS'):
+                # PyInstaller temp folder (during runtime)
+                bundle_dir = sys._MEIPASS
+            else:
+                # Installed location
+                bundle_dir = os.path.dirname(sys.executable)
         else:
-            # Running in development
-            base_path = os.path.dirname(__file__)
+            # Running as script
+            bundle_dir = os.path.dirname(__file__)
         
-        # Possible paths to search
         possible_paths = [
-            # PyInstaller paths
-            os.path.join(base_path, filename),
-            os.path.join(base_path, "data", filename),  # For GeoJSON in data folder
+            # Check bundle directory first
+            os.path.join(bundle_dir, filename),
+            os.path.join(bundle_dir, "data", filename),
+            os.path.join(bundle_dir, "assets", filename),
             
-            # Development paths
+            # Check current working directory
             filename,
             os.path.join("data", filename),
             os.path.join("assets", filename),
-            os.path.join(base_path, filename),
-            os.path.join(base_path, "..", "..", filename),
-            os.path.join(base_path, "..", "..", "data", filename),
+            
+            # Check relative to script file
+            os.path.join(os.path.dirname(__file__), filename),
+            os.path.join(os.path.dirname(__file__), "..", "..", filename),
+            os.path.join(os.path.dirname(__file__), "..", "..", "data", filename),
         ]
         
         for path in possible_paths:
-            if os.path.exists(path):
-                print(f"✅ Found {filename} at: {path}")
-                return path
+            abs_path = os.path.abspath(path)
+            if os.path.exists(abs_path):
+                print(f"✅ Found {filename} at: {abs_path}")
+                return abs_path
         
-        print(f"❌ {filename} not found in any location")
-        print(f"   Searched base: {base_path}")
+        print(f"❌ {filename} not found in any of these locations:")
+        for path in possible_paths:
+            print(f"   - {os.path.abspath(path)}")
         return None
-
-
-
+    
     def create_choropleth_map(self, base_map_path: str, geojson_path):
         """Create choropleth map with polygon-based coloring."""
         try:
@@ -651,52 +657,70 @@ class ReportsPage(QWidget):
         content_layout.setContentsMargins(16, 16, 16, 16)
         content_layout.setSpacing(16)
         
-        map_widget = SuitabilityMapWidget(self.results, self)
-        content_layout.addWidget(map_widget)
+        # ✅ CHECK: Only show map if results are valid
+        has_valid_results = (
+            self.results and 
+            isinstance(self.results, dict) and 
+            "crop_name" in self.results and 
+            "lsi" in self.results and 
+            "lsc" in self.results
+        )
+
+        if has_valid_results:
+            # Show the map widget
+            map_widget = SuitabilityMapWidget(self.results, self)
+            content_layout.addWidget(map_widget)
+
         
-        buttons_row = QHBoxLayout()
-        buttons_row.setSpacing(12)
-        
-        btn_advanced = QPushButton("View Detailed Report")
-        btn_advanced.setFixedHeight(40)
-        btn_advanced.setStyleSheet("""
-            QPushButton {
-                background-color: #ffffff;
-                color: #5b8a5b;
-                border-radius: 6px;
-                border: 1px solid #7d9d7f;
-                padding: 8px 16px;
-                font-size: 14px;
-                font-weight: 600;
-            }
-            QPushButton:hover {
-                background-color: #f5f9f5;
-            }
-        """)
-        btn_advanced.clicked.connect(self.open_advanced_report)
-        buttons_row.addWidget(btn_advanced)
-        
-        btn_new = QPushButton("New Evaluation")
-        btn_new.setFixedHeight(40)
-        btn_new.setStyleSheet("""
-            QPushButton {
-                background-color: #5b8a5b;
-                color: white;
-                border-radius: 6px;
-                padding: 8px 16px;
-                font-size: 14px;
-            }
-            QPushButton:hover {
-                background-color: #4c7a4c;
-            }
-        """)
-        btn_new.clicked.connect(self.new_evaluation_requested.emit)
-        buttons_row.addWidget(btn_new)
-        
-        buttons_row.addStretch()
-        content_layout.addLayout(buttons_row)
+            # Action buttons (shown with results)
+            buttons_row = QHBoxLayout()
+            buttons_row.setSpacing(12)
+            
+            btn_advanced = QPushButton("View Detailed Report")
+            btn_advanced.setFixedHeight(40)
+            btn_advanced.setStyleSheet("""
+                QPushButton {
+                    background-color: #ffffff;
+                    color: #5b8a5b;
+                    border-radius: 6px;
+                    border: 1px solid #7d9d7f;
+                    padding: 8px 16px;
+                    font-size: 14px;
+                    font-weight: 600;
+                }
+                QPushButton:hover {
+                    background-color: #f5f9f5;
+                }
+            """)
+            btn_advanced.clicked.connect(self.open_advanced_report)
+            buttons_row.addWidget(btn_advanced)
+            
+            btn_new = QPushButton("New Evaluation")
+            btn_new.setFixedHeight(40)
+            btn_new.setStyleSheet("""
+                QPushButton {
+                    background-color: #5b8a5b;
+                    color: white;
+                    border-radius: 6px;
+                    padding: 8px 16px;
+                    font-size: 14px;
+                }
+                QPushButton:hover {
+                    background-color: #4c7a4c;
+                }
+            """)
+            btn_new.clicked.connect(self.new_evaluation_requested.emit)
+            buttons_row.addWidget(btn_new)
+            
+            buttons_row.addStretch()
+            content_layout.addLayout(buttons_row)
+
+        else:
+            # Show placeholder when no results
+            placeholder = self.create_no_reports_placeholder()
+            content_layout.addWidget(placeholder)
+
         content_layout.addStretch()
-        
         main_layout.addWidget(scroll)
 
 
@@ -708,6 +732,117 @@ class ReportsPage(QWidget):
         self.advanced_window.show()
         self.advanced_window.raise_()
         self.advanced_window.activateWindow()
+
+
+    def create_no_reports_placeholder(self):
+        """Create a minimal, professional placeholder widget."""
+        placeholder = QFrame()
+        placeholder.setStyleSheet("""
+            QFrame {
+                background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                    stop:0 #fafcfa, stop:1 #f5f9f5);
+                border-radius: 16px;
+                border: none;
+            }
+        """)
+
+        layout = QVBoxLayout(placeholder)
+        layout.setAlignment(Qt.AlignCenter)
+        layout.setSpacing(32)
+        layout.setContentsMargins(100, 100, 100, 100)
+
+        # Create custom painted icon
+        icon_label = QLabel()
+        icon_pixmap = QPixmap(140, 140)
+        icon_pixmap.fill(Qt.transparent)
+
+        painter = QPainter(icon_pixmap)
+        painter.setRenderHint(QPainter.Antialiasing)
+
+        # Draw document icon in dark colors
+        doc_rect = QRect(30, 20, 80, 100)
+        painter.setBrush(QColor(255, 255, 255))
+        painter.setPen(QPen(QColor(60, 80, 60), 3))
+        painter.drawRoundedRect(doc_rect, 6, 6)
+
+        # Folded corner
+        corner_path = QPainterPath()
+        corner_path.moveTo(110, 20)
+        corner_path.lineTo(110, 40)
+        corner_path.lineTo(90, 40)
+        corner_path.closeSubpath()
+        painter.setBrush(QColor(220, 230, 220))
+        painter.setPen(QPen(QColor(60, 80, 60), 2))
+        painter.drawPath(corner_path)
+
+        # Text lines on document
+        painter.setPen(QPen(QColor(100, 120, 100), 2.5))
+        for i in range(4):
+            y_pos = 45 + (i * 15)
+            line_width = 50 if i < 3 else 30
+            painter.drawLine(45, y_pos, 45 + line_width, y_pos)
+
+        # Chart/graph icon on document
+        painter.setBrush(QColor(91, 138, 91, 100))
+        painter.setPen(Qt.NoPen)
+        painter.drawRect(45, 85, 8, 20)
+        painter.drawRect(57, 75, 8, 30)
+        painter.drawRect(69, 80, 8, 25)
+
+        painter.end()
+
+        icon_label.setPixmap(icon_pixmap)
+        icon_label.setAlignment(Qt.AlignCenter)
+        layout.addWidget(icon_label)
+
+        # Title
+        title = QLabel("No Reports Available")
+        title.setFont(QFont("Segoe UI", 28, QFont.Bold))
+        title.setStyleSheet("color: #3d5a3f; background: transparent; border: none;")
+        title.setAlignment(Qt.AlignCenter)
+        layout.addWidget(title)
+
+        # Simple description
+        description = QLabel("Start evaluating crops to generate suitability reports")
+        description.setFont(QFont("Segoe UI", 14))
+        description.setStyleSheet("color: #8a9a8c; background: transparent; border: none;")
+        description.setAlignment(Qt.AlignCenter)
+        layout.addWidget(description)
+
+        # Spacer
+        layout.addSpacing(16)
+
+        # Call-to-action button
+        btn_new = QPushButton("Go to Input Page")
+        btn_new.setFixedHeight(54)
+        btn_new.setFixedWidth(220)
+        btn_new.setCursor(Qt.PointingHandCursor)
+        btn_new.setStyleSheet("""
+            QPushButton {
+                background-color: #5b8a5b;
+                color: white;
+                border-radius: 10px;
+                padding: 16px 32px;
+                font-size: 16px;
+                font-weight: 600;
+                border: none;
+            }
+            QPushButton:hover {
+                background-color: #4c7a4c;
+            }
+            QPushButton:pressed {
+                background-color: #3d6a3d;
+            }
+        """)
+        btn_new.clicked.connect(self.new_evaluation_requested.emit)
+
+        button_layout = QHBoxLayout()
+        button_layout.addStretch()
+        button_layout.addWidget(btn_new)
+        button_layout.addStretch()
+        layout.addLayout(button_layout)
+
+        return placeholder
 
     def load_evaluations(self):
         """Load evaluation results from database"""

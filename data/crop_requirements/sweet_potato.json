@@ -26,12 +26,6 @@
           "S3_high": {"range": [35.1, 40.0], "rating": 0.60},
           "N2_low": {"range": [null, 15.9], "rating": 0.25},
           "N2_high": {"range": [40.1, null], "rating": 0.25}
-        },
-        "mean_relative_humidity_driest_month_pct": {
-          "S1_0": {"range": [null, 59.9], "rating": 1.0},
-          "S1_1": {"range": [60.0, 75.0], "rating": 0.95},
-          "S2": {"range": [75.1, 85.0], "rating": 0.85},
-          "S3": {"range": [85.1, null], "rating": 0.60}
         }
       }
     },
@@ -184,10 +178,10 @@
   
   "soil_fertility_requirements": {
     "apparent_cec_cmol_kg_clay": {
-      "S1_0": {"range": [24.01, null], "rating": 1.0},
-      "S1_1": {"range": [16.0, 24.0], "rating": 0.95},
-      "S2": {"range": [null, 15.9], "rating": 0.85},
-      "S3": {"range": [null, 15.9], "rating": 0.60}
+      "S1_0": {"range": [24.0, null], "rating": 1.0},
+      "S1_1": {"range": [16.1, 23.9], "rating": 0.95},
+      "S2": {"range": [null, 16.0], "rating": 0.85},
+      "S3": {"range": [null, 16.0], "rating": 0.60}
     },
     "base_saturation_pct": {
       "S1_0": {"range": [50.01, null], "rating": 1.0},

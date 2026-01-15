@@ -7,7 +7,7 @@ Based on Escomen et al. 2024 methodology and Square Root Method
 from PySide6.QtWidgets import (QWidget, QVBoxLayout, QHBoxLayout, QLabel, QScrollArea,
                                 QFrame, QGridLayout, QLineEdit, QComboBox, QGroupBox,
                                 QDoubleSpinBox, QMessageBox, QFileDialog, QPushButton, QApplication)
-from PySide6.QtCore import Qt, Signal
+from PySide6.QtCore import Qt, Signal, QObject, QEvent
 from PySide6.QtGui import QFont, QColor, QPalette
 from PySide6.QtWidgets import QGraphicsDropShadowEffect
 import openpyxl
@@ -15,6 +15,9 @@ from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from datetime import datetime
 import os
 from database.db_manager import get_database
+
+
+
 
 
 # Import evaluation engine
@@ -25,6 +28,24 @@ except ImportError as e:
     print(f"⚠️ Warning: Could not import SuitabilityEvaluator: {e}")
     EVALUATOR_AVAILABLE = False
 
+class NoWheelSpinBox(QDoubleSpinBox):
+    """
+    Custom QDoubleSpinBox that ignores mouse wheel events.
+    Prevents accidental value changes when scrolling the page.
+    """
+    
+    def wheelEvent(self, event):
+        """Override wheelEvent to completely ignore scroll wheel"""
+        event.ignore()
+class NoWheelComboBox(QComboBox):
+    """
+    Custom QComboBox that ignores mouse wheel events.
+    Prevents accidental selection changes when scrolling.
+    """
+    
+    def wheelEvent(self, event):
+        """Override wheelEvent to ignore scroll wheel"""
+        event.ignore()
 
 class EnhancedButton(QPushButton):
     """Enhanced button with modern styling"""
@@ -95,6 +116,8 @@ class InputPage(QWidget):
         self.season_input = None
         self.season_label = None
         self.seasonal_info = None
+        self.clay_activity_combo = None
+        self.cec_input = None
 
         
         # Define seasonal crops based on Escomen et al. Table 7
@@ -217,38 +240,44 @@ class InputPage(QWidget):
         main_layout.setContentsMargins(0, 0, 0, 0)
         main_layout.addWidget(self.scroll)
 
-        # --- Scroll event handling for disabling dropdowns ---
-        self._scroll_timer = None
-        self._setup_scroll_handling()
-    def _get_all_comboboxes(self):
-        """Return all QComboBox widgets in the form."""
-        boxes = []
-        for attr in ["crop_input", "season_input", "site_input", "texture_input", "flooding_input", "drainage_input"]:
-            box = getattr(self, attr, None)
-            if box:
-                boxes.append(box)
-        return boxes
+        self._install_combobox_protection()
 
-    def _set_comboboxes_enabled(self, enabled):
-        for box in self._get_all_comboboxes():
-            box.setEnabled(enabled)
-
-    def _setup_scroll_handling(self):
-        from PySide6.QtCore import QTimer
-        self._scroll_timer = QTimer()
-        self._scroll_timer.setSingleShot(True)
-        self._scroll_timer.timeout.connect(lambda: self._set_comboboxes_enabled(True))
-
-        # Install event filter to catch scroll events
-        self.scroll.viewport().installEventFilter(self)
-
-    def eventFilter(self, obj, event):
-        from PySide6.QtCore import QEvent
-        if obj == self.scroll.viewport():
-            if event.type() in (QEvent.Wheel, QEvent.Scroll, QEvent.MouseMove):
-                self._set_comboboxes_enabled(False)
-                self._scroll_timer.start(350)  # Re-enable after 350ms of no scroll
-        return super().eventFilter(obj, event)
+    def _install_combobox_protection(self):
+        """
+        Install event filter on all comboboxes to prevent accidental 
+        scroll wheel changes while scrolling the page.
+        """
+        from PySide6.QtCore import QEvent, QObject
+        
+        class ComboBoxWheelFilter(QObject):
+            """Event filter that blocks wheel events unless combobox has focus"""
+            def eventFilter(self, obj, event):
+                if event.type() == QEvent.Wheel:
+                    # Only allow wheel events if the combobox has focus
+                    if not obj.hasFocus():
+                        event.ignore()
+                        return True  # Block the event
+                return False  # Allow other events
+        
+        # Create one filter instance
+        self._combobox_filter = ComboBoxWheelFilter()
+        
+        # Apply to all comboboxes
+        comboboxes = [
+            self.crop_input,
+            self.season_input,
+            self.site_input,
+            self.texture_input,
+            self.flooding_input,
+            self.drainage_input
+        ]
+        
+        for combo in comboboxes:
+            if combo:
+                combo.installEventFilter(self._combobox_filter)
+                combo.setFocusPolicy(Qt.StrongFocus)
+        
+        print("✅ Combobox scroll protection installed")
 
     def create_header(self):
         """Create page header"""
@@ -353,7 +382,7 @@ class InputPage(QWidget):
         crop_label.setStyleSheet("color: #4a6a4c;")
         grid.addWidget(crop_label, 0, 0)
         
-        self.crop_input = QComboBox()
+        self.crop_input = NoWheelComboBox()
         self.crop_input.addItems([
             "Select a crop...",
             "Arabica Coffee", "Banana", "Cabbage", "Carrots", "Cocoa",
@@ -397,7 +426,7 @@ class InputPage(QWidget):
         self.season_label.setVisible(False)
         grid.addWidget(self.season_label, 1, 0)
         
-        self.season_input = QComboBox()
+        self.season_input = NoWheelComboBox()
         self.season_input.addItems([
             "Select season...",
             "January - April (Dry Season)",
@@ -539,7 +568,7 @@ class InputPage(QWidget):
         site_label.setStyleSheet("color: #4a6a4c;")
         grid.addWidget(site_label, 0, 0)
         
-        self.site_input = QComboBox()
+        self.site_input = NoWheelComboBox()
         self.site_input.addItems([
             "Select barangay...",
             "Aposong", "Bagoaingud", "Bangco (Pob.)", "Bansayan",
@@ -715,39 +744,66 @@ class InputPage(QWidget):
                 height: 0;
             }
         """
-        
+        row_index = 0
+
         for i, field_data in enumerate(fields):
             label_text, key, min_val, max_val, default, step = field_data
             
             label = QLabel(label_text)
             label.setFont(QFont("Segoe UI", 12, QFont.Medium))
             label.setStyleSheet("color: #4a6a4c; background: transparent; border: none;")
-            grid.addWidget(label, i, 0)
+            grid.addWidget(label, row_index, 0)
             
-            spinbox = QDoubleSpinBox()
+            spinbox = NoWheelSpinBox()
+            spinbox.setButtonSymbols(QDoubleSpinBox.NoButtons)
             spinbox.setRange(min_val, max_val)
             spinbox.setValue(default)
             spinbox.setSingleStep(step)
+            spinbox.setButtonSymbols(QDoubleSpinBox.NoButtons)
+            spinbox.setFocusPolicy(Qt.StrongFocus) 
             spinbox.setMinimumHeight(40)
             spinbox.setStyleSheet(spinbox_style)
             
+            # ✅ NEW: Special handling for CEC field
+            if key == "cec":
+                self.cec_input = spinbox
+                spinbox.valueChanged.connect(
+                    lambda val: self.on_cec_value_changed(str(val))
+                )
+
             self.soil_inputs[key] = spinbox
-            grid.addWidget(spinbox, i, 1)
+            grid.addWidget(spinbox, row_index, 1)
+
+            row_index += 1  # ✅ INCREMENT HERE (after adding spinbox)
+
+            # ✅ Add clay activity IMMEDIATELY after CEC field
+            if key == "cec" and title == "Soil Fertility Characteristics":
+                clay_label = QLabel("Clay Activity Type:")
+                clay_label.setFont(QFont("Segoe UI", 12, QFont.Medium))
+                clay_label.setStyleSheet(
+                    "color: #daa520; font-weight: bold; "
+                    "background: transparent; border: none;"
+                )
+                clay_label.hide()  # ✅ ADD THIS - Hide by default
+                self.clay_activity_label = clay_label  # ✅ ADD THIS - Store reference
+
+                self.clay_activity_combo = self.create_clay_activity_selector()
+
+                grid.addWidget(clay_label, row_index, 0)
+                grid.addWidget(self.clay_activity_combo, row_index, 1)
+
+                row_index += 1
         
         if include_texture:
-            texture_label = QLabel("Soil Texture")
+            texture_label = QLabel("Soil Texture:")
             texture_label.setFont(QFont("Segoe UI", 12, QFont.Medium))
             texture_label.setStyleSheet("color: #4a6a4c; background: transparent; border: none;")
-            grid.addWidget(texture_label, len(fields), 0)
-            
-            self.texture_input = QComboBox()
-            # Start with default options - will be updated by crop selection
+            grid.addWidget(texture_label, row_index, 0)
+
+            self.texture_input = NoWheelComboBox()
             self.texture_input.addItems([
-                "Select texture...",
-                "C - Clay",
-                "CL - Clay Loam",
-                "L - Loam",
-                "S - Sand"
+                "Select texture...", "C - Clay", "CL - Clay Loam", 
+                "L - Loam", "S - Sand"
             ])
             self.texture_input.setMinimumHeight(40)
             self.texture_input.setStyleSheet("""
@@ -759,28 +815,79 @@ class InputPage(QWidget):
                     font-size: 14px;
                     color: #3d5a3f;
                 }
-                QComboBox:focus {
-                    border-color: #7d9d7f;
-                }
-                QComboBox::drop-down {
-                    border: none;
-                    width: 30px;
-                }
-                QComboBox::down-arrow {
-                    image: none;
-                    border: 5px solid transparent;
-                    border-top: 6px solid #3d5a3f;
-                    width: 0;
-                    height: 0;
-                    margin-right: 8px;
-                }
             """)
-            grid.addWidget(self.texture_input, len(fields), 1)
+            grid.addWidget(self.texture_input, row_index, 1)
         
         layout.addLayout(grid)
         return container
+    
+    def create_clay_activity_selector(self):
+        """Create clay activity dropdown (initially hidden)"""
+        selector = NoWheelComboBox()
+        selector.addItems([
+            "Low activity (1:1 clays - Kaolinite) (<16(-))",
+            "High activity (2:1 clays - Montmorillonite (<16(+))"
+        ])
+        selector.setToolTip(
+            "When CEC ≤16, specify clay type:\n"
+            "• Low (1:1): Kaolinite, Halloysite - Poor nutrient retention\n"
+            "• High (2:1): Montmorillonite, Vermiculite - Better retention"
+        )
+        selector.setMinimumHeight(40)
+        selector.setStyleSheet("""
+            QComboBox {
+                background: #fffacd;
+                border: 2px solid #f0e68c;
+                border-radius: 6px;
+                padding: 8px 12px;
+                font-size: 13px;
+                color: #8b7500;
+                font-weight: 500;
+            }
+            QComboBox:focus {
+                border-color: #daa520;
+                background: #ffffe0;
+            }
+            QComboBox::drop-down {
+                border: none;
+                width: 30px;
+            }
+            QComboBox::down-arrow {
+                image: none;
+                border: 5px solid transparent;
+                border-top: 6px solid #8b7500;
+                width: 0;
+                height: 0;
+                margin-right: 8px;
+            }
+        """)
+        selector.hide()  #
+        return selector
 
+    def on_cec_value_changed(self, value_text):
+        """Show clay activity selector only when CEC equals exactly 16"""
+        try:
+            cec_value = float(value_text) if value_text else 0
 
+            # Show only when CEC is exactly 16
+            if cec_value == 16.0:
+                if self.clay_activity_combo and self.clay_activity_combo.isHidden():
+                    self.clay_activity_combo.show()
+                    # Also show the label
+                    if hasattr(self, 'clay_activity_label'):
+                        self.clay_activity_label.show()
+            else:
+                if self.clay_activity_combo:
+                    self.clay_activity_combo.hide()
+                    # Also hide the label
+                    if hasattr(self, 'clay_activity_label'):
+                        self.clay_activity_label.hide()
+        except ValueError:
+            if self.clay_activity_combo:
+                self.clay_activity_combo.hide()
+                if hasattr(self, 'clay_activity_label'):
+                    self.clay_activity_label.hide()
+                    
     def create_wetness_subsection(self):
         """
         Create wetness subsection with flooding and drainage.
@@ -841,7 +948,7 @@ class InputPage(QWidget):
         flooding_label.setStyleSheet("color: #4a6a4c; background: transparent; border: none;")
         grid.addWidget(flooding_label, 0, 0)
         
-        self.flooding_input = QComboBox()
+        self.flooding_input = NoWheelComboBox()
         self.flooding_input.addItems([
             "Select flooding class...",
             "Fo - No flooding",
@@ -860,7 +967,7 @@ class InputPage(QWidget):
         drainage_label.setStyleSheet("color: #4a6a4c; background: transparent; border: none;")
         grid.addWidget(drainage_label, 1, 0)
         
-        self.drainage_input = QComboBox()
+        self.drainage_input = NoWheelComboBox()
         self.drainage_input.addItems([
             "Select drainage class...",
             "good - Well drained",
@@ -976,10 +1083,13 @@ class InputPage(QWidget):
             label.setStyleSheet("color: #4a6a4c;")
             grid.addWidget(label, i, 0)
             
-            spinbox = QDoubleSpinBox()
+            spinbox = NoWheelSpinBox()
+            spinbox.setButtonSymbols(QDoubleSpinBox.NoButtons)
             spinbox.setRange(min_val, max_val)
             spinbox.setValue(default)
             spinbox.setSingleStep(step)
+            spinbox.setButtonSymbols(QDoubleSpinBox.NoButtons)
+            spinbox.setFocusPolicy(Qt.StrongFocus) 
             spinbox.setMinimumHeight(44)
             spinbox.setStyleSheet(spinbox_style)
             
@@ -1488,6 +1598,11 @@ class InputPage(QWidget):
         data['base_saturation'] = self.soil_inputs['base_saturation'].value()
         data['sum_basic_cations'] = self.soil_inputs['sum_basic_cations'].value()  # ✅ NEW LINE
         data['cec'] = self.soil_inputs['cec'].value()
+        if self.clay_activity_combo and self.clay_activity_combo.isVisible():
+            selected = self.clay_activity_combo.currentText()
+            data['clay_activity'] = "low" if "Low" in selected else "high"
+        else:
+            data['clay_activity'] = "unknown"
         
         # ===== SALINITY =====
         data['ec'] = self.soil_inputs['ece'].value()
@@ -1709,28 +1824,56 @@ class InputPage(QWidget):
 
 
     def clear_form(self):
-        """Clear all form inputs"""
-        self.site_input.clear()
-        
-        for spinbox in self.soil_inputs.values():
-            spinbox.setValue(0)
-        
-        if hasattr(self, 'texture_input'):
+        """
+        Clear all form inputs while preserving dropdown options.
+        ✅ FIXED: Resets dropdowns to placeholder without removing items.
+        """
+        # Clear climate numeric inputs
+        for widget in self.climate_inputs.values():
+            if isinstance(widget, (QDoubleSpinBox, NoWheelSpinBox)):
+                widget.setValue(0.0)
+
+        # Clear soil numeric inputs
+        for widget in self.soil_inputs.values():
+            if isinstance(widget, (QDoubleSpinBox, NoWheelSpinBox)):
+                widget.setValue(0.0)
+
+        # Reset texture dropdown
+        if hasattr(self, 'texture_input') and self.texture_input:
+            if self.texture_input.count() == 0:
+                self.texture_input.addItems(self._current_texture_options)
             self.texture_input.setCurrentIndex(0)
-        if hasattr(self, 'flooding_input'):
-            self.flooding_input.setCurrentIndex(0)
-        if hasattr(self, 'drainage_input'):
+
+        # Reset drainage dropdown
+        if hasattr(self, 'drainage_input') and self.drainage_input:
+            if self.drainage_input.count() == 0:
+                self.drainage_input.addItems(self._current_drainage_options)
             self.drainage_input.setCurrentIndex(0)
-        
+
+        # Reset flooding dropdown
+        if hasattr(self, 'flooding_input') and self.flooding_input:
+            if self.flooding_input.count() == 0:
+                self.flooding_input.addItems(self._cached_flooding_options)
+            self.flooding_input.setCurrentIndex(0)
+
+        # ✅ FIXED: Reset site dropdown (was causing grayed-out issue)
+        if hasattr(self, 'site_input') and self.site_input:
+            if self.site_input.count() == 0:
+                self.site_input.addItems(self._cached_site_names)
+            self.site_input.setCurrentIndex(0)  # Just reset to "Select barangay..."
+
+        # Reset crop selection
         if self.crop_input:
             self.crop_input.setCurrentIndex(0)
+
+        # Reset season selection
         if self.season_input:
             self.season_input.setCurrentIndex(0)
-        
-        for spinbox in self.climate_inputs.values():
-            spinbox.setValue(spinbox.minimum())
-        
-        print("✅ Form cleared")
+
+        # Reset soil-crop association
+        self.current_soil_crop = None
+
+        print("✅ Form cleared successfully - all dropdowns preserved")
 
     def save_data(self):
         """Save soil data to database"""

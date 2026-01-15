@@ -562,29 +562,29 @@
     "apparent_cec_cmol_kg_clay": {
       "S1": {
         "range": [
-          24.01,
+          24.1,
           null
         ],
         "rating": 1.0
       },
       "S1_1": {
         "range": [
-          16.0,
-          24.0
+          16.1,
+          23.9
         ],
         "rating": 0.95
       },
       "S2": {
         "range": [
           null,
-          15.9
+          16.0
         ],
         "rating": 0.85
       },
       "S3": {
         "range": [
           null,
-          16.1
+          16.0
         ],
         "rating": 0.6
       }
@@ -592,7 +592,7 @@
     "base_saturation_pct": {
       "S1": {
         "range": [
-          50.01,
+          50.0,
           null
         ],
         "rating": 1.0
@@ -600,7 +600,7 @@
       "S1_1": {
         "range": [
           35.0,
-          50.0
+          49.9
         ],
         "rating": 0.95
       },
@@ -622,7 +622,7 @@
     "sum_basic_cations_cmol_kg": {
       "S1": {
         "range": [
-          4.01,
+          4.1,
           null
         ],
         "rating": 1.0
@@ -630,7 +630,7 @@
       "S1_1": {
         "range": [
           2.8,
-          4.0
+          3.9
         ],
         "rating": 0.95
       },
@@ -724,7 +724,7 @@
     "organic_carbon_pct": {
       "S1": {
         "range": [
-          2.1,
+          2.0,
           null
         ],
         "rating": 1.0
@@ -732,7 +732,7 @@
       "S1_1": {
         "range": [
           1.2,
-          2.0
+          1.9
         ],
         "rating": 0.95
       },

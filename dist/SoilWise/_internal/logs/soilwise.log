@@ -1,7 +1,7 @@
-2026-01-10 14:24:18 - __main__ - INFO - main.py:18 - ============================================================
-2026-01-10 14:24:18 - __main__ - INFO - main.py:19 - Starting SoilWise v1.0.0
-2026-01-10 14:24:18 - __main__ - INFO - main.py:20 - ============================================================
-2026-01-10 14:24:18 - __main__ - INFO - main.py:26 - QApplication created
-2026-01-10 14:24:21 - __main__ - INFO - main.py:31 - Main window displayed
-2026-01-10 14:24:21 - __main__ - INFO - main.py:34 - Starting event loop
-2026-01-10 14:24:57 - __main__ - INFO - main.py:37 - Application exited with code: 0
+2026-01-15 00:15:55 - __main__ - INFO - main.py:18 - ============================================================
+2026-01-15 00:15:55 - __main__ - INFO - main.py:19 - Starting SoilWise v1.0.0
+2026-01-15 00:15:55 - __main__ - INFO - main.py:20 - ============================================================
+2026-01-15 00:15:55 - __main__ - INFO - main.py:26 - QApplication created
+2026-01-15 00:15:57 - __main__ - INFO - main.py:31 - Main window displayed
+2026-01-15 00:15:57 - __main__ - INFO - main.py:34 - Starting event loop
+2026-01-15 00:16:08 - __main__ - INFO - main.py:37 - Application exited with code: 0

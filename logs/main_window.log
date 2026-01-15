@@ -8396,3 +8396,1205 @@
 2026-01-10 16:04:00 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
 2026-01-10 16:04:02 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
 2026-01-10 16:04:21 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-10 16:47:13 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-10 16:47:14 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-10 16:47:14 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-10 16:47:14 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-10 16:47:16 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 16:47:17 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-10 16:47:18 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 16:47:27 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Sugarcane
+2026-01-10 16:47:27 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 64.92, Classification: S2fs
+2026-01-10 16:47:27 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Sugarcane)
+2026-01-10 16:47:27 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 16:47:27 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 16:47:27 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 16:47:46 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-10 16:47:48 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-10 16:47:48 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-10 16:57:29 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-10 16:57:31 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-10 16:57:32 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-10 16:57:32 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-10 16:57:33 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 16:57:46 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Sorghum
+2026-01-10 16:57:46 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 68.93, Classification: S2c
+2026-01-10 16:57:46 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Sorghum)
+2026-01-10 16:57:46 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 16:57:46 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 16:57:46 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 16:57:49 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 16:58:13 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Banana
+2026-01-10 16:58:13 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 21.05, Classification: Nfs
+2026-01-10 16:58:13 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Banana)
+2026-01-10 16:58:13 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 16:58:13 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 16:58:13 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 16:58:15 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 16:58:31 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Maize
+2026-01-10 16:58:31 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 18.83, Classification: Nf
+2026-01-10 16:58:31 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Maize)
+2026-01-10 16:58:31 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 16:58:31 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 16:58:31 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 16:58:33 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 16:58:45 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Pineapple
+2026-01-10 16:58:45 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 33.33, Classification: S3cf
+2026-01-10 16:58:45 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Pineapple)
+2026-01-10 16:58:45 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 16:58:46 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 16:58:46 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 16:58:47 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 16:58:48 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-10 16:58:48 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-10 16:58:50 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-10 16:58:50 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 16:58:51 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-10 16:59:33 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-10 16:59:33 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-10 16:59:39 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 16:59:40 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-10 16:59:43 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 16:59:44 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-10 16:59:45 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 16:59:45 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-10 16:59:45 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-10 18:55:03 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-10 18:55:05 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-10 18:55:06 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-10 18:55:06 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-10 18:55:07 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 18:57:33 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-10 18:57:35 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-10 18:57:35 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-10 18:57:35 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-10 18:57:37 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 19:01:30 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Oil Palm
+2026-01-10 19:01:30 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 37.69, Classification: S3s
+2026-01-10 19:01:30 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Oil Palm)
+2026-01-10 19:01:30 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 19:01:31 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 19:01:31 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 19:01:32 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-10 19:01:33 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 20:07:55 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-10 20:07:57 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-10 20:07:57 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-10 20:07:57 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-10 20:07:58 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 20:08:24 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Cabbage
+2026-01-10 20:08:24 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 22.16, Classification: Nf
+2026-01-10 20:08:24 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Cabbage)
+2026-01-10 20:08:24 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 20:08:24 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 20:08:24 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 20:08:26 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 20:08:45 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Carrots
+2026-01-10 20:08:45 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 15.36, Classification: Nf
+2026-01-10 20:08:45 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Carrots)
+2026-01-10 20:08:45 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 20:08:45 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 20:08:45 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 20:08:47 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 20:09:00 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Maize
+2026-01-10 20:09:00 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 18.83, Classification: Nf
+2026-01-10 20:09:00 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Maize)
+2026-01-10 20:09:00 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 20:09:00 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 20:09:00 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 20:09:01 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 20:09:14 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Pineapple
+2026-01-10 20:09:14 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 33.33, Classification: S3cf
+2026-01-10 20:09:14 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Pineapple)
+2026-01-10 20:09:14 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 20:09:14 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 20:09:14 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 20:09:15 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 20:09:32 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Sugarcane
+2026-01-10 20:09:32 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 64.92, Classification: S2fs
+2026-01-10 20:09:32 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Sugarcane)
+2026-01-10 20:09:32 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 20:09:32 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 20:09:32 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 20:09:36 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-10 20:09:36 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-10 20:09:38 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 20:10:14 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Sweet Potato
+2026-01-10 20:10:14 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 30.73, Classification: S3cf
+2026-01-10 20:10:14 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Sweet Potato)
+2026-01-10 20:10:14 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 20:10:14 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 20:10:14 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 20:10:15 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-10 20:10:16 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 20:11:49 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Sweet Potato
+2026-01-10 20:11:49 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 31.53, Classification: S3cf
+2026-01-10 20:11:49 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Sweet Potato)
+2026-01-10 20:11:49 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 20:11:49 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 20:11:49 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 20:11:59 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-10 20:12:56 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 20:13:01 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Sweet Potato
+2026-01-10 20:13:01 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 31.53, Classification: S3cf
+2026-01-10 20:13:01 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Sweet Potato)
+2026-01-10 20:13:01 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 20:13:01 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 20:13:01 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 20:13:03 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 20:13:09 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Sweet Potato
+2026-01-10 20:13:09 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 31.53, Classification: S3cf
+2026-01-10 20:13:10 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Sweet Potato)
+2026-01-10 20:13:10 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 20:13:10 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 20:13:10 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 20:13:17 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 20:13:29 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-10 20:13:29 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 22.16, Classification: Nf
+2026-01-10 20:13:29 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-10 20:13:29 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 20:13:29 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 20:13:29 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 20:13:48 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 20:13:51 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-10 20:13:51 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 22.16, Classification: Nf
+2026-01-10 20:13:51 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-10 20:13:51 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 20:13:51 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 20:13:51 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 20:14:17 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 20:15:04 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-10 20:15:04 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 20.43, Classification: Nf
+2026-01-10 20:15:04 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-10 20:15:04 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 20:15:04 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 20:15:04 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 20:15:40 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-10 20:16:36 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-10 20:16:36 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 31.53, Classification: S3f
+2026-01-10 20:16:36 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-10 20:16:36 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-10 20:16:36 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-10 20:16:37 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-10 20:16:37 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 10:55:42 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 10:55:44 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 10:55:45 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 10:55:45 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 10:55:47 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 10:55:48 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 10:56:21 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 10:56:34 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-11 10:56:37 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 10:56:40 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-11 10:56:40 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-11 10:56:41 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 10:56:43 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-11 10:56:43 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 10:56:44 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 10:56:45 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 10:56:58 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Oil Palm
+2026-01-11 10:56:58 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 37.69, Classification: S3s
+2026-01-11 10:56:58 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Oil Palm)
+2026-01-11 10:56:58 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 10:56:58 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 10:56:58 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 10:58:49 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-11 10:58:49 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-11 10:58:50 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-11 10:59:29 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 10:59:29 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 10:59:36 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-11 10:59:36 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-11 10:59:36 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-11 10:59:36 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-11 10:59:39 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 10:59:40 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 11:20:30 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 11:20:32 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 11:20:32 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 11:20:32 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 11:20:34 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 11:20:47 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Pineapple
+2026-01-11 11:20:47 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 33.33, Classification: S3cf
+2026-01-11 11:20:47 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Pineapple)
+2026-01-11 11:20:47 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 11:20:47 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 11:20:47 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 11:20:49 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-11 11:20:51 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 11:24:08 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 11:24:09 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 11:24:10 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 11:24:10 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 11:24:12 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 11:24:21 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Oil Palm
+2026-01-11 11:24:21 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 37.69, Classification: S3s
+2026-01-11 11:24:21 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Oil Palm)
+2026-01-11 11:24:21 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 11:24:21 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 11:24:21 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 11:53:20 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 11:53:21 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 11:53:21 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 11:53:21 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 11:53:23 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 11:53:31 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Oil Palm
+2026-01-11 11:53:31 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 37.69, Classification: S3s
+2026-01-11 11:53:31 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Oil Palm)
+2026-01-11 11:53:31 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 11:53:31 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 11:53:31 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 11:53:32 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 11:53:33 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-11 11:53:34 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 11:54:01 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 11:54:02 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 11:54:02 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 11:54:02 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 11:54:05 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 11:54:16 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Oil Palm
+2026-01-11 11:54:16 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 37.69, Classification: S3s
+2026-01-11 11:54:16 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Oil Palm)
+2026-01-11 11:54:16 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 11:54:16 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 11:54:16 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 11:54:17 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-11 11:54:20 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 11:54:22 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 15:38:42 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 15:38:43 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 15:38:44 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 15:38:44 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 15:38:46 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 15:38:56 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-11 15:38:56 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 22.16, Classification: Nf
+2026-01-11 15:38:56 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-11 15:38:56 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 15:38:56 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 15:38:56 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 15:38:58 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 15:41:28 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-11 15:41:28 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 31.53, Classification: S3f
+2026-01-11 15:41:28 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-11 15:41:28 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 15:41:28 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 15:41:29 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 15:41:32 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 15:41:51 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-11 15:41:51 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 31.53, Classification: S3f
+2026-01-11 15:41:51 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-11 15:41:51 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 15:41:51 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 15:41:51 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 15:47:34 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 15:47:35 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 15:47:35 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 15:47:35 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 15:47:36 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 15:48:15 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Oil Palm
+2026-01-11 15:48:15 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 37.69, Classification: S3s
+2026-01-11 15:48:15 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Oil Palm)
+2026-01-11 15:48:15 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 15:48:15 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 15:48:15 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 15:48:42 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 15:48:43 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-11 15:48:43 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 15:48:43 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-11 15:48:43 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-11 15:48:44 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 15:49:06 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-11 15:49:06 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-11 15:49:19 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 15:49:20 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 15:49:24 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 15:50:08 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-11 15:50:08 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-11 15:50:44 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 15:50:46 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 15:50:46 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 15:50:46 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 15:50:47 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-11 15:50:47 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-11 15:50:55 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 17:58:54 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 17:58:55 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 17:58:55 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 17:58:56 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 18:00:16 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 18:00:38 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Pineapple
+2026-01-11 18:00:38 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 33.33, Classification: S3cf
+2026-01-11 18:00:38 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Pineapple)
+2026-01-11 18:00:38 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 18:00:38 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 18:00:38 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 18:04:13 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 18:50:29 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 18:52:51 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 18:52:52 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 18:52:52 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 18:52:52 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 18:52:54 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 18:56:27 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 18:56:28 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 18:56:28 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 18:56:28 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 18:56:30 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:01:01 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 19:01:02 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 19:01:02 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:01:02 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 19:01:04 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:04:36 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 19:04:37 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 19:04:38 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:04:38 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 19:04:39 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:05:35 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-11 19:05:35 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 24.66, Classification: Nf
+2026-01-11 19:05:35 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-11 19:05:35 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:05:35 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:05:35 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:05:38 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:05:57 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-11 19:05:57 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 35.09, Classification: S3f
+2026-01-11 19:05:57 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-11 19:05:57 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:05:57 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:05:57 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:05:58 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:06:16 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-11 19:06:16 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 35.09, Classification: S3f
+2026-01-11 19:06:16 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-11 19:06:16 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:06:16 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:06:16 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:06:18 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:06:58 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-11 19:06:58 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 31.53, Classification: S3f
+2026-01-11 19:06:58 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-11 19:06:58 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:06:58 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:06:58 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:07:14 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:07:21 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-11 19:07:21 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 31.53, Classification: S3f
+2026-01-11 19:07:21 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-11 19:07:21 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:07:21 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:07:21 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:07:23 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:07:46 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-11 19:07:46 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 25.06, Classification: S3cf
+2026-01-11 19:07:46 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-11 19:07:46 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:07:46 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:07:46 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:07:47 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:08:18 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-11 19:08:18 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 25.06, Classification: S3cf
+2026-01-11 19:08:18 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-11 19:08:18 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:08:18 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:08:18 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:08:36 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:08:43 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-11 19:08:43 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 25.06, Classification: S3cf
+2026-01-11 19:08:43 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-11 19:08:43 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:08:43 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:08:43 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:08:44 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:09:24 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 19:09:24 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 19:09:25 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:09:25 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 19:09:27 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:10:24 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-11 19:10:24 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 35.09, Classification: S3f
+2026-01-11 19:10:24 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-11 19:10:24 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:10:24 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:10:24 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:10:25 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:10:48 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-11 19:10:48 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 35.09, Classification: S3f
+2026-01-11 19:10:48 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-11 19:10:48 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:10:48 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:10:48 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:10:48 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:11:52 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 19:11:53 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 19:11:53 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:11:53 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 19:11:55 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:12:26 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-11 19:12:26 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 35.09, Classification: S3f
+2026-01-11 19:12:26 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-11 19:12:26 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:12:26 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:12:26 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:12:28 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:14:07 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-11 19:14:07 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 35.09, Classification: S3f
+2026-01-11 19:14:07 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-11 19:14:07 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:14:07 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:14:07 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:14:15 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 19:14:16 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 19:14:17 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:14:17 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 19:14:33 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:15:57 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-11 19:15:57 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 35.09, Classification: S3f
+2026-01-11 19:15:57 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-11 19:15:57 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:15:57 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:15:57 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:15:58 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:17:27 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 19:17:28 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 19:17:29 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:17:29 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 19:17:30 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:18:03 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-11 19:18:03 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 35.09, Classification: S3f
+2026-01-11 19:18:03 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-11 19:18:03 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:18:03 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:18:03 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:24:25 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 19:24:27 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 19:24:27 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:24:27 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 19:24:28 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:25:09 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-11 19:25:09 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 24.42, Classification: Ncf
+2026-01-11 19:25:09 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-11 19:25:09 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:25:09 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:25:09 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:25:10 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:25:20 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-11 19:25:20 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 25.06, Classification: S3cf
+2026-01-11 19:25:20 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-11 19:25:20 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:25:20 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:25:20 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:27:30 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 19:27:31 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 19:27:32 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:27:32 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 19:27:34 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:27:39 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-11 19:27:52 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:27:52 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:28:11 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Sugarcane
+2026-01-11 19:28:11 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 64.92, Classification: S2fs
+2026-01-11 19:28:11 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Sugarcane)
+2026-01-11 19:28:11 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:28:11 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:28:11 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:28:39 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:29:13 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Sorghum
+2026-01-11 19:29:13 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 68.93, Classification: S2c
+2026-01-11 19:29:13 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Sorghum)
+2026-01-11 19:29:13 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:29:13 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:29:13 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:29:14 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:30:28 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 19:30:29 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 19:30:29 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:30:29 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 19:30:31 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:32:12 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Pineapple
+2026-01-11 19:32:12 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 0.01, Classification: Ncnst
+2026-01-11 19:32:12 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Pineapple)
+2026-01-11 19:32:12 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:32:13 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:32:13 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:33:35 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:34:51 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 19:34:52 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 19:34:53 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:34:53 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 19:34:54 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:36:17 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Pineapple
+2026-01-11 19:36:17 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 68.93, Classification: S2f
+2026-01-11 19:36:17 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Pineapple)
+2026-01-11 19:36:17 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:36:17 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:36:17 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:36:18 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:36:27 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:36:39 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:36:58 - SoilWise.ui.main_window - INFO - main_window.py:418 - New evaluation requested, navigating to Input page
+2026-01-11 19:36:58 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:37:01 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:39:00 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:39:04 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:39:05 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:39:05 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-11 19:39:06 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:39:40 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Maize
+2026-01-11 19:39:40 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 18.83, Classification: Nf
+2026-01-11 19:39:40 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Maize)
+2026-01-11 19:39:40 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-11 19:39:40 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-11 19:39:40 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:39:48 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:39:59 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:40:02 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:40:03 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:40:03 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-11 19:43:58 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 19:43:59 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 19:44:00 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:44:00 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 19:46:39 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 19:46:40 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 19:46:40 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:46:40 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 19:47:21 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 19:47:22 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 19:47:22 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:47:22 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 19:48:11 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:48:11 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:48:22 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:48:23 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:48:24 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:48:25 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-11 19:48:27 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:48:28 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:53:01 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 19:53:03 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 19:53:03 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:53:03 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 19:53:05 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:53:05 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:53:41 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 19:53:42 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 19:53:43 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:53:43 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 19:53:45 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:53:46 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:55:26 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 19:55:28 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 19:55:28 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:55:28 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 19:55:42 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:55:42 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:55:52 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:55:55 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:56:08 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:56:11 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-11 19:56:12 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:56:20 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-11 19:56:20 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-11 19:56:28 - SoilWise.ui.main_window - INFO - main_window.py:454 - View report requested for: None
+2026-01-11 19:56:28 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:56:31 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-11 19:56:32 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-11 19:58:44 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 19:58:45 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 19:58:46 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:58:46 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 19:58:48 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-11 19:58:48 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-11 19:58:48 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-11 19:58:48 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-11 19:59:08 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:59:09 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 19:59:12 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-11 19:59:12 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 19:59:14 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-11 19:59:14 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-11 19:59:25 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:59:25 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 19:59:26 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-11 19:59:28 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 20:01:51 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 20:01:52 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 20:01:52 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 20:01:52 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 20:03:12 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 20:03:13 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 20:03:14 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 20:03:14 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 20:04:38 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 20:04:39 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 20:04:39 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 20:04:39 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 20:04:41 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-11 20:04:43 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-11 20:04:44 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 20:04:45 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-11 20:04:45 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-11 20:04:48 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 21:07:50 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 21:07:52 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 21:07:52 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 21:07:52 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 21:07:53 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 21:07:54 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-11 21:07:54 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-11 21:07:56 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-11 21:34:36 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-11 21:34:37 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-11 21:34:37 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-11 21:34:37 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-11 21:34:41 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-12 12:53:06 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-12 12:53:08 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-12 12:53:09 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-12 12:53:09 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-12 12:53:29 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-13 21:18:06 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-13 21:18:08 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-13 21:18:09 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-13 21:18:09 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-13 21:18:27 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-13 21:18:38 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Carrots
+2026-01-13 21:18:38 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 15.36, Classification: Nf
+2026-01-13 21:18:38 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Carrots)
+2026-01-13 21:18:38 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-13 21:18:38 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-13 21:18:38 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-13 21:18:49 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-13 21:18:54 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-14 19:59:39 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 19:59:41 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 19:59:43 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 19:59:43 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 19:59:45 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 20:00:07 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Maize
+2026-01-14 20:00:07 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 78.37, Classification: S1f
+2026-01-14 20:00:07 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Maize)
+2026-01-14 20:00:07 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 20:00:07 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 20:00:07 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 20:00:12 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 20:00:23 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 20:00:25 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 20:00:25 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 20:00:25 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 20:00:29 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 20:01:28 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Maize
+2026-01-14 20:01:28 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 100.00, Classification: S1cfnstw
+2026-01-14 20:01:28 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Maize)
+2026-01-14 20:01:28 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 20:01:29 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 20:01:29 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 20:01:30 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 20:02:09 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 20:02:10 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 20:02:11 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 20:02:11 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 20:02:13 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 20:02:27 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Maize
+2026-01-14 20:02:27 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 20.43, Classification: Nf
+2026-01-14 20:02:27 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Maize)
+2026-01-14 20:02:27 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 20:02:27 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 20:02:27 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 20:02:28 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 20:02:34 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Maize
+2026-01-14 20:02:34 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 18.83, Classification: Nf
+2026-01-14 20:02:34 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Maize)
+2026-01-14 20:02:34 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 20:02:34 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 20:02:34 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 20:02:35 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 20:02:43 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 20:02:44 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 20:02:44 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 20:02:44 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 20:02:46 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 20:02:55 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Maize
+2026-01-14 20:02:55 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 20.43, Classification: Nf
+2026-01-14 20:02:55 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Maize)
+2026-01-14 20:02:55 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 20:02:55 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 20:02:55 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 20:03:37 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 20:03:38 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 20:03:38 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 20:03:38 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 20:03:40 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 20:03:57 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Maize
+2026-01-14 20:03:57 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 20.43, Classification: Nf
+2026-01-14 20:03:57 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Maize)
+2026-01-14 20:03:57 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 20:03:57 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 20:03:57 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 20:03:58 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 20:05:10 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 20:05:11 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 20:05:12 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 20:05:12 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 20:05:13 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 20:05:23 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Maize
+2026-01-14 20:05:23 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 20.43, Classification: Nf
+2026-01-14 20:05:23 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Maize)
+2026-01-14 20:05:23 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 20:05:23 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 20:05:23 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 20:07:11 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 20:07:12 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 20:07:12 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 20:07:12 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 20:07:14 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 20:07:49 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Oil Palm
+2026-01-14 20:07:49 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 37.69, Classification: S3s
+2026-01-14 20:07:49 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Oil Palm)
+2026-01-14 20:07:49 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 20:07:49 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 20:07:49 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 20:09:12 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 20:09:13 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 20:09:14 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 20:09:14 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 20:09:15 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 20:09:38 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Oil Palm
+2026-01-14 20:09:38 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 37.69, Classification: S3s
+2026-01-14 20:09:38 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Oil Palm)
+2026-01-14 20:09:38 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 20:09:38 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 20:09:38 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 20:11:01 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 20:11:02 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 20:11:03 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 20:11:03 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 20:11:05 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 20:11:22 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Oil Palm
+2026-01-14 20:11:22 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 34.75, Classification: S3s
+2026-01-14 20:11:22 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Oil Palm)
+2026-01-14 20:11:22 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 20:11:22 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 20:11:22 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 20:11:24 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 20:20:32 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 20:20:33 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 20:20:34 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 20:20:34 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 20:20:36 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 20:20:58 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Sweet Potato
+2026-01-14 20:20:58 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 30.73, Classification: S3cf
+2026-01-14 20:20:58 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Sweet Potato)
+2026-01-14 20:20:58 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 20:20:58 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 20:20:59 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 20:57:03 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 20:57:04 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 20:57:05 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 20:57:05 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 20:57:06 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 21:23:57 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 21:23:58 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 21:23:59 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 21:23:59 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 21:24:00 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 21:24:32 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Cabbage
+2026-01-14 21:24:32 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 22.16, Classification: Nf
+2026-01-14 21:24:32 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Cabbage)
+2026-01-14 21:24:32 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 21:24:32 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 21:24:32 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 21:36:07 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 21:36:08 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 21:36:09 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 21:36:09 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 21:36:10 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 21:40:18 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 21:41:17 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 21:43:26 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 21:43:27 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 21:43:28 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 21:43:28 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 21:43:29 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 21:45:37 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 21:45:39 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 21:45:39 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 21:45:39 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 21:45:40 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 21:47:35 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 21:47:36 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 21:47:37 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 21:47:37 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 21:47:38 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 21:50:14 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 21:50:15 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 21:50:15 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 21:50:15 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 21:50:16 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 21:50:36 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 21:50:37 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 21:50:37 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 21:50:37 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 21:50:38 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 21:51:04 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Carrots
+2026-01-14 21:51:04 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 15.36, Classification: Nf
+2026-01-14 21:51:04 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Carrots)
+2026-01-14 21:51:04 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 21:51:04 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 21:51:04 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 21:51:06 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 21:51:38 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 21:51:39 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 21:51:40 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 21:51:40 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 21:51:41 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 21:59:29 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 21:59:30 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 21:59:31 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 21:59:31 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 21:59:32 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 21:59:58 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Oil Palm
+2026-01-14 21:59:58 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 37.69, Classification: S3s
+2026-01-14 21:59:58 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Oil Palm)
+2026-01-14 21:59:58 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 21:59:58 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 21:59:58 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 22:00:00 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 22:01:04 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:01:06 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:01:06 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 22:01:06 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 22:01:07 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 22:02:42 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:02:44 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:02:44 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 22:02:44 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 22:02:45 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 22:03:31 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:03:32 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:03:32 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 22:03:32 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 22:03:35 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 22:04:14 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Sugarcane
+2026-01-14 22:04:14 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 59.86, Classification: S2fs
+2026-01-14 22:04:14 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Sugarcane)
+2026-01-14 22:04:15 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 22:04:15 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 22:04:15 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 22:04:40 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 22:04:47 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Sugarcane
+2026-01-14 22:04:47 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 35.50, Classification: S3f
+2026-01-14 22:04:47 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Sugarcane)
+2026-01-14 22:04:47 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 22:04:48 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 22:04:48 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 22:07:38 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:07:39 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:07:39 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 22:07:39 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 22:07:47 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 22:08:11 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 22:09:21 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:09:22 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:09:22 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 22:09:22 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 22:09:23 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 22:09:24 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 22:09:37 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 22:19:14 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:19:15 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:19:15 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 0
+2026-01-14 22:19:15 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 22:19:18 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 1
+2026-01-14 22:19:18 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 3
+2026-01-14 22:19:29 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 2
+2026-01-14 22:19:30 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 1
+2026-01-14 22:19:42 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Tomato
+2026-01-14 22:19:42 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 22.16, Classification: Nf
+2026-01-14 22:19:42 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Tomato)
+2026-01-14 22:19:42 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 22:19:42 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 22:19:42 - SoilWise.ui.main_window - INFO - main_window.py:382 - Updating Reports page with new results...
+2026-01-14 22:19:44 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 3
+2026-01-14 22:19:45 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 1
+2026-01-14 22:23:00 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:23:02 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:23:02 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 0
+2026-01-14 22:23:02 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 22:23:03 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 3
+2026-01-14 22:23:04 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 1
+2026-01-14 22:23:07 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 0
+2026-01-14 22:23:07 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 1
+2026-01-14 22:23:30 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Pineapple
+2026-01-14 22:23:30 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 33.33, Classification: S3cf
+2026-01-14 22:23:30 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Pineapple)
+2026-01-14 22:23:30 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 22:23:30 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 22:23:30 - SoilWise.ui.main_window - INFO - main_window.py:382 - Updating Reports page with new results...
+2026-01-14 22:24:38 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:24:39 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:24:39 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 0
+2026-01-14 22:24:39 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 22:24:41 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 3
+2026-01-14 22:24:41 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 2
+2026-01-14 22:24:42 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 1
+2026-01-14 22:24:51 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Oil Palm
+2026-01-14 22:24:51 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 37.69, Classification: S3s
+2026-01-14 22:24:51 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Oil Palm)
+2026-01-14 22:24:51 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 22:24:51 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 22:24:51 - SoilWise.ui.main_window - INFO - main_window.py:382 - Updating Reports page with new results...
+2026-01-14 22:24:51 - SoilWise.ui.main_window - INFO - main_window.py:384 - Reports page updated successfully
+2026-01-14 22:24:51 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 3
+2026-01-14 22:26:50 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:26:51 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:26:51 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 0
+2026-01-14 22:26:51 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 22:26:52 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 1
+2026-01-14 22:27:04 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Sugarcane
+2026-01-14 22:27:04 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 64.92, Classification: S2fs
+2026-01-14 22:27:04 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Sugarcane)
+2026-01-14 22:27:04 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 22:27:04 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 22:27:04 - SoilWise.ui.main_window - INFO - main_window.py:382 - Updating Reports page with new results...
+2026-01-14 22:27:53 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:27:54 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:27:54 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 0
+2026-01-14 22:27:54 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 22:27:56 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 1
+2026-01-14 22:28:08 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Pineapple
+2026-01-14 22:28:08 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 33.33, Classification: S3cf
+2026-01-14 22:28:08 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Pineapple)
+2026-01-14 22:28:08 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 22:28:08 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 22:28:08 - SoilWise.ui.main_window - INFO - main_window.py:382 - Updating Reports page with new results...
+2026-01-14 22:29:38 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:29:39 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:29:40 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 0
+2026-01-14 22:29:40 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 22:29:41 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 1
+2026-01-14 22:29:49 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Sugarcane
+2026-01-14 22:29:49 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 64.92, Classification: S2fs
+2026-01-14 22:29:49 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Sugarcane)
+2026-01-14 22:29:49 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 22:29:49 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 22:29:49 - SoilWise.ui.main_window - INFO - main_window.py:382 - Updating Reports page with new results...
+2026-01-14 22:34:41 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:34:42 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:34:42 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 0
+2026-01-14 22:34:42 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 22:34:44 - SoilWise.ui.main_window - INFO - main_window.py:414 - Changing to page index: 1
+2026-01-14 22:34:52 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Pineapple
+2026-01-14 22:34:52 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 33.33, Classification: S3cf
+2026-01-14 22:34:52 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Pineapple)
+2026-01-14 22:34:52 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 22:34:52 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 22:34:52 - SoilWise.ui.main_window - INFO - main_window.py:382 - Updating Reports page with new results...
+2026-01-14 22:35:45 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:35:46 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:36:12 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:36:13 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:36:13 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 22:36:13 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 22:36:15 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-14 22:36:15 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 22:36:18 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 22:36:26 - SoilWise.ui.main_window - INFO - main_window.py:358 - Evaluation complete for Pineapple
+2026-01-14 22:36:26 - SoilWise.ui.main_window - INFO - main_window.py:359 -   LSI: 33.33, Classification: S3cf
+2026-01-14 22:36:26 - SoilWise.ui.main_window - INFO - main_window.py:370 - Passed soil data to Crop Evaluation page (Last crop: Pineapple)
+2026-01-14 22:36:26 - SoilWise.ui.main_window - INFO - main_window.py:376 - Auto-refreshing Evaluation History page...
+2026-01-14 22:36:26 - SoilWise.ui.main_window - INFO - main_window.py:378 - Evaluation History refreshed successfully
+2026-01-14 22:36:26 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 22:36:34 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 4
+2026-01-14 22:36:34 - SoilWise.ui.main_window - INFO - main_window.py:443 - Refreshing Evaluation History on page load...
+2026-01-14 22:36:36 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 22:36:36 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 22:36:47 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:36:49 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:36:49 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 22:36:49 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 22:36:50 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 22:42:24 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:42:25 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:42:25 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 22:42:25 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 22:42:27 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 3
+2026-01-14 22:42:27 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 2
+2026-01-14 22:42:28 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 1
+2026-01-14 22:42:28 - SoilWise.ui.main_window - INFO - main_window.py:423 - Changing to page index: 0
+2026-01-14 22:44:19 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:44:20 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:47:03 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:47:04 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:51:54 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:51:55 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:56:11 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:56:12 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:56:12 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-14 22:56:12 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 22:56:14 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 22:56:17 - SoilWise.ui.main_window - INFO - main_window.py:415 - New evaluation requested, navigating to Input page
+2026-01-14 22:56:17 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 1
+2026-01-14 22:56:18 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-14 22:56:20 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 1
+2026-01-14 22:56:30 - SoilWise.ui.main_window - INFO - main_window.py:355 - Evaluation complete for Oil Palm
+2026-01-14 22:56:30 - SoilWise.ui.main_window - INFO - main_window.py:356 -   LSI: 37.69, Classification: S3s
+2026-01-14 22:56:30 - SoilWise.ui.main_window - INFO - main_window.py:367 - Passed soil data to Crop Evaluation page (Last crop: Oil Palm)
+2026-01-14 22:56:30 - SoilWise.ui.main_window - INFO - main_window.py:373 - Auto-refreshing Evaluation History page...
+2026-01-14 22:56:30 - SoilWise.ui.main_window - INFO - main_window.py:375 - Evaluation History refreshed successfully
+2026-01-14 22:56:30 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 22:56:33 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-14 22:56:35 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 22:56:42 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 22:56:43 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 22:56:44 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-14 22:56:44 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 22:56:45 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 22:57:05 - SoilWise.ui.main_window - INFO - main_window.py:415 - New evaluation requested, navigating to Input page
+2026-01-14 22:57:05 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 1
+2026-01-14 22:57:06 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 23:03:06 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 23:03:07 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 23:03:07 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-14 23:03:07 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 23:03:08 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 23:03:23 - SoilWise.ui.main_window - INFO - main_window.py:415 - New evaluation requested, navigating to Input page
+2026-01-14 23:03:23 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 1
+2026-01-14 23:03:25 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-14 23:03:26 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 1
+2026-01-14 23:03:28 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 4
+2026-01-14 23:03:28 - SoilWise.ui.main_window - INFO - main_window.py:440 - Refreshing Evaluation History on page load...
+2026-01-14 23:03:29 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 23:14:19 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 23:14:20 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 23:14:20 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-14 23:14:20 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 23:14:22 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 23:14:31 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 23:14:33 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 23:14:33 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-14 23:14:33 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 23:14:35 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 23:18:07 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 23:18:08 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 23:18:53 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 23:18:54 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 23:18:55 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-14 23:18:55 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 23:18:56 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 2
+2026-01-14 23:18:56 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 1
+2026-01-14 23:18:57 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 4
+2026-01-14 23:18:57 - SoilWise.ui.main_window - INFO - main_window.py:440 - Refreshing Evaluation History on page load...
+2026-01-14 23:18:58 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 23:19:21 - SoilWise.ui.main_window - INFO - main_window.py:415 - New evaluation requested, navigating to Input page
+2026-01-14 23:19:21 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 1
+2026-01-14 23:19:22 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 23:19:57 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 23:19:59 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 23:19:59 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-14 23:19:59 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 23:20:00 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 23:27:03 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 23:27:05 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 23:27:05 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-14 23:27:05 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 23:27:06 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 1
+2026-01-14 23:27:07 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 2
+2026-01-14 23:27:08 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 23:28:55 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 23:28:56 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 23:28:57 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-14 23:28:57 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 23:28:58 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 23:29:31 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 23:29:32 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 23:29:33 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-14 23:29:33 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 23:29:44 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 23:29:56 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 23:29:57 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 23:29:57 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-14 23:29:57 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 23:29:58 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 1
+2026-01-14 23:30:08 - SoilWise.ui.main_window - INFO - main_window.py:355 - Evaluation complete for Oil Palm
+2026-01-14 23:30:08 - SoilWise.ui.main_window - INFO - main_window.py:356 -   LSI: 37.69, Classification: S3s
+2026-01-14 23:30:08 - SoilWise.ui.main_window - INFO - main_window.py:367 - Passed soil data to Crop Evaluation page (Last crop: Oil Palm)
+2026-01-14 23:30:08 - SoilWise.ui.main_window - INFO - main_window.py:373 - Auto-refreshing Evaluation History page...
+2026-01-14 23:30:08 - SoilWise.ui.main_window - INFO - main_window.py:375 - Evaluation History refreshed successfully
+2026-01-14 23:30:08 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 23:30:14 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 2
+2026-01-14 23:30:15 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 4
+2026-01-14 23:30:15 - SoilWise.ui.main_window - INFO - main_window.py:440 - Refreshing Evaluation History on page load...
+2026-01-14 23:30:15 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 23:30:16 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 4
+2026-01-14 23:30:16 - SoilWise.ui.main_window - INFO - main_window.py:440 - Refreshing Evaluation History on page load...
+2026-01-14 23:30:19 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-14 23:30:25 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 23:31:26 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 23:31:27 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 23:31:27 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-14 23:31:27 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 23:31:28 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 23:31:37 - SoilWise.ui.main_window - INFO - main_window.py:415 - New evaluation requested, navigating to Input page
+2026-01-14 23:31:37 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 1
+2026-01-14 23:43:49 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 23:43:51 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 23:43:51 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-14 23:43:51 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 23:43:54 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 1
+2026-01-14 23:44:09 - SoilWise.ui.main_window - INFO - main_window.py:355 - Evaluation complete for Carrots
+2026-01-14 23:44:09 - SoilWise.ui.main_window - INFO - main_window.py:356 -   LSI: 15.36, Classification: Nf
+2026-01-14 23:44:09 - SoilWise.ui.main_window - INFO - main_window.py:367 - Passed soil data to Crop Evaluation page (Last crop: Carrots)
+2026-01-14 23:44:09 - SoilWise.ui.main_window - INFO - main_window.py:373 - Auto-refreshing Evaluation History page...
+2026-01-14 23:44:09 - SoilWise.ui.main_window - INFO - main_window.py:375 - Evaluation History refreshed successfully
+2026-01-14 23:44:09 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-14 23:54:05 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-14 23:54:06 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-14 23:54:07 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-14 23:54:07 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-14 23:54:08 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 2
+2026-01-14 23:54:09 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 1
+2026-01-14 23:54:18 - SoilWise.ui.main_window - INFO - main_window.py:355 - Evaluation complete for Sweet Potato
+2026-01-14 23:54:18 - SoilWise.ui.main_window - INFO - main_window.py:356 -   LSI: 31.53, Classification: S3cf
+2026-01-14 23:54:18 - SoilWise.ui.main_window - INFO - main_window.py:367 - Passed soil data to Crop Evaluation page (Last crop: Sweet Potato)
+2026-01-14 23:54:18 - SoilWise.ui.main_window - INFO - main_window.py:373 - Auto-refreshing Evaluation History page...
+2026-01-14 23:54:18 - SoilWise.ui.main_window - INFO - main_window.py:375 - Evaluation History refreshed successfully
+2026-01-14 23:54:18 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-15 00:10:50 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-15 00:10:52 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-15 00:10:52 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-15 00:10:52 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-15 00:10:53 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 1
+2026-01-15 00:11:01 - SoilWise.ui.main_window - INFO - main_window.py:355 - Evaluation complete for Pineapple
+2026-01-15 00:11:01 - SoilWise.ui.main_window - INFO - main_window.py:356 -   LSI: 33.33, Classification: S3cf
+2026-01-15 00:11:01 - SoilWise.ui.main_window - INFO - main_window.py:367 - Passed soil data to Crop Evaluation page (Last crop: Pineapple)
+2026-01-15 00:11:01 - SoilWise.ui.main_window - INFO - main_window.py:373 - Auto-refreshing Evaluation History page...
+2026-01-15 00:11:01 - SoilWise.ui.main_window - INFO - main_window.py:375 - Evaluation History refreshed successfully
+2026-01-15 00:11:01 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-15 00:12:02 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-15 00:12:03 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-15 00:12:04 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-15 00:12:04 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-15 00:12:05 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-15 00:12:05 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 2
+2026-01-15 00:12:05 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 1
+2026-01-15 00:12:13 - SoilWise.ui.main_window - INFO - main_window.py:355 - Evaluation complete for Cabbage
+2026-01-15 00:12:13 - SoilWise.ui.main_window - INFO - main_window.py:356 -   LSI: 22.16, Classification: Nf
+2026-01-15 00:12:13 - SoilWise.ui.main_window - INFO - main_window.py:367 - Passed soil data to Crop Evaluation page (Last crop: Cabbage)
+2026-01-15 00:12:13 - SoilWise.ui.main_window - INFO - main_window.py:373 - Auto-refreshing Evaluation History page...
+2026-01-15 00:12:13 - SoilWise.ui.main_window - INFO - main_window.py:375 - Evaluation History refreshed successfully
+2026-01-15 00:12:13 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-15 13:15:45 - SoilWise.ui.main_window - WARNING - main_window.py:74 - Logo file not found at: SoilWise\assets\images\SOILWISE.png
+2026-01-15 13:15:46 - SoilWise.ui.main_window - INFO - main_window.py:330 - Crop Evaluation page created
+2026-01-15 13:15:47 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
+2026-01-15 13:15:47 - SoilWise.ui.main_window - INFO - main_window.py:59 - MainWindow initialized
+2026-01-15 13:17:22 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 1
+2026-01-15 13:17:22 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-15 13:17:31 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 4
+2026-01-15 13:17:31 - SoilWise.ui.main_window - INFO - main_window.py:440 - Refreshing Evaluation History on page load...
+2026-01-15 13:17:44 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 3
+2026-01-15 13:17:46 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 2
+2026-01-15 13:17:55 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 1
+2026-01-15 13:17:55 - SoilWise.ui.main_window - INFO - main_window.py:420 - Changing to page index: 0
