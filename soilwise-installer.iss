@@ -2,7 +2,7 @@
 AppName=SoilWise
 AppVersion=1.0.0
 AppVerName=SoilWise v1.0.0
-AppPublisher=Sayr - College of Information and Computing Sciences
+AppPublisher=Sayr - College of Information and Computing Sciences 
 AppPublisherURL=https://www.msumain.edu.ph/
 AppCopyright=Copyright (C) 2026 CICS
 VersionInfoVersion=1.0.0.0

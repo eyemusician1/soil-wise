@@ -246,7 +246,7 @@
     "flooding": {
       "S1_0": {"values": ["Fo"], "rating": 1.0},
       "S3": {"values": ["F1"], "rating": 0.60},
-      "N2": {"values": ["F2", "F2+", "F3"], "rating": 0.25}
+      "N2": {"values": ["F2+"], "rating": 0.25}
     },
     "drainage": {
       "S1_0": {"values": ["good"], "rating": 1.0},
@@ -300,7 +300,8 @@
     "apparent_cec_cmol_kg_clay": {
       "S1_0": {"range": [24.1, null], "rating": 1.0},
       "S1_1": {"range": [16.1, 24.0], "rating": 0.95},
-      "S2": {"range": [null, 16.0], "rating": 0.85}
+      "S2": {"range": [null, 16.0], "rating": 0.85},
+      "S3": {"range": [null, 16.0], "rating": 0.60}
     },
     "base_saturation_pct": {
       "S1_0": {"range": [50.1, null], "rating": 1.0},
@@ -317,13 +318,13 @@
     "ph_h2o": {
       "S1_0": {"range": [6.2, 7.0], "rating": 1.0},
       "S1_1_low": {"range": [6.0, 6.19], "rating": 0.95},
-      "S1_1_high": {"range": [7.01, 7.5], "rating": 0.95},
+      "S1_1_high": {"range": [7.1, 7.5], "rating": 0.95},
       "S2_low": {"range": [5.5, 5.9], "rating": 0.85},
-      "S2_high": {"range": [7.51, 8.0], "rating": 0.85},
+      "S2_high": {"range": [7.6, 8.0], "rating": 0.85},
       "S3_low": {"range": [5.0, 5.49], "rating": 0.60},
-      "S3_high": {"range": [8.2, 8.01], "rating": 0.60},
+      "S3_high": {"range": [8.1, 8.2], "rating": 0.60},
       "N1": {"range": [null, 4.9], "rating": 0.40},
-      "N2": {"range": [8.21, null], "rating": 0.25}
+      "N2": {"range": [8.3, null], "rating": 0.25}
     },
     "organic_carbon_pct": {
       "S1_0": {"range": [2.1, null], "rating": 1.0},

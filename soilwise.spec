@@ -65,6 +65,17 @@ a = Analysis(
         'http',
         'xmlrpc',
         'pydoc',
+        # ✅ NEW: Additional exclusions for faster startup
+        'IPython',
+        'notebook',
+        'jupyter',
+        'sphinx',
+        'pytest',
+        'setuptools',
+        'distutils',
+        'pip',
+        'wheel',
+        'pkg_resources',
     ],
     win_no_prefer_redirects=False,
     win_private_assemblies=False,
@@ -83,8 +94,8 @@ exe = EXE(
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
-    upx=True,
-    console=False,  # TEMPORARILY TRUE FOR DEBUGGING - Change to False later
+    upx=False,  # ✅ CHANGED: Disabled UPX for 30-50% faster startup
+    console=False,
     disable_windowed_traceback=False,
     argv_emulation=False,
     target_arch=None,
@@ -99,7 +110,7 @@ coll = COLLECT(
     a.zipfiles,
     a.datas,
     strip=False,
-    upx=True,
+    upx=False,  # ✅ CHANGED: Disabled UPX here too
     upx_exclude=[],
     name='SoilWise',
 )

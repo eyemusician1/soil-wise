@@ -179,7 +179,7 @@
       "S3_low": {"range": [5.0, 5.4], "rating": 0.6},
       "S3_high": {"range": [7.7, 8.2], "rating": 0.6},
       "N1": {"range": [null, 4.9], "rating": 0.4},
-      "N2_low": {"range": [8.1, null], "rating": 0.25}
+      "N2_low": {"range": [8.3, null], "rating": 0.25}
     },
     "organic_carbon_pct": {
       "S1_0": {"range": [2.4, null], "rating": 1.0},

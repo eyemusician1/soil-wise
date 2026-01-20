@@ -154,7 +154,7 @@
       "N2": {"range": [55.1, null], "rating": 0.25}
     },
     "soil_depth_cm": {
-      "S1_0": {"range": [100.01, null], "rating": 1.0},
+      "S1_0": {"range": [100.1, null], "rating": 1.0},
       "S1_1": {"range": [75.0, 100.0], "rating": 0.95},
       "S2": {"range": [50.0, 74.9], "rating": 0.85},
       "S3": {"range": [20.0, 49.9], "rating": 0.60},
@@ -184,13 +184,13 @@
       "S3": {"range": [null, 16.0], "rating": 0.60}
     },
     "base_saturation_pct": {
-      "S1_0": {"range": [50.01, null], "rating": 1.0},
+      "S1_0": {"range": [50.1, null], "rating": 1.0},
       "S1_1": {"range": [35.0, 50.0], "rating": 0.95},
       "S2": {"range": [20.0, 34.9], "rating": 0.85},
       "S3": {"range": [null, 19.9], "rating": 0.60}
     },
     "sum_basic_cations_cmol_kg": {
-      "S1_0": {"range": [5.01, null], "rating": 1.0},
+      "S1_0": {"range": [5.1, null], "rating": 1.0},
       "S1_1": {"range": [3.5, 5.0], "rating": 0.95},
       "S2": {"range": [2.0, 3.49], "rating": 0.85},
       "S3": {"range": [null, 1.99], "rating": 0.60}
@@ -204,10 +204,10 @@
       "S3_low": {"range": [4.5, 4.79], "rating": 0.60},
       "S3_high": {"range": [8.41, 8.5], "rating": 0.60},
       "N1": {"range": [null, 4.49], "rating": 0.40},
-      "N2": {"range": [8.51, null], "rating": 0.25}
+      "N2": {"range": [8.6, null], "rating": 0.25}
     },
     "organic_carbon_pct": {
-      "S1_0": {"range": [3.01, null], "rating": 1.0},
+      "S1_0": {"range": [3.1, null], "rating": 1.0},
       "S1_1": {"range": [2.0, 3.0], "rating": 0.95},
       "S2": {"range": [1.0, 1.99], "rating": 0.85},
       "S3": {"range": [null, 0.99], "rating": 0.60}

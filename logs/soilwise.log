@@ -4430,3 +4430,113 @@ TypeError: 'NoneType' object is not subscriptable
 2026-01-15 13:15:47 - __main__ - INFO - run.py:167 - [OK] Application started successfully
 2026-01-15 13:15:47 - __main__ - INFO - run.py:168 - ======================================================================
 2026-01-15 13:17:57 - __main__ - INFO - run.py:188 - Application shutting down
+2026-01-15 23:44:15 - __main__ - INFO - run.py:146 - ======================================================================
+2026-01-15 23:44:15 - __main__ - INFO - run.py:147 - Starting SoilWise v1.0.0
+2026-01-15 23:44:15 - __main__ - INFO - run.py:148 - ======================================================================
+2026-01-15 23:44:15 - __main__ - INFO - run.py:28 - Initializing database...
+2026-01-15 23:44:15 - __main__ - INFO - run.py:32 - [OK] Database initialized: C:\Users\ACER LAPTOP\Documents\SoilWise\soilwise.db
+2026-01-15 23:44:15 - __main__ - INFO - run.py:36 - Database stats: 13 crops, 313 evaluations
+2026-01-15 23:44:15 - __main__ - INFO - run.py:120 - [OK] Database loaded: 13 crops available
+2026-01-15 23:44:15 - __main__ - INFO - run.py:163 - Creating main window...
+2026-01-15 23:44:19 - __main__ - INFO - run.py:167 - [OK] Application started successfully
+2026-01-15 23:44:19 - __main__ - INFO - run.py:168 - ======================================================================
+2026-01-15 23:44:50 - __main__ - INFO - run.py:188 - Application shutting down
+2026-01-16 19:33:55 - __main__ - INFO - run.py:146 - ======================================================================
+2026-01-16 19:33:55 - __main__ - INFO - run.py:147 - Starting SoilWise v1.0.0
+2026-01-16 19:33:55 - __main__ - INFO - run.py:148 - ======================================================================
+2026-01-16 19:33:55 - __main__ - INFO - run.py:28 - Initializing database...
+2026-01-16 19:33:55 - __main__ - INFO - run.py:32 - [OK] Database initialized: C:\Users\ACER LAPTOP\Documents\SoilWise\soilwise.db
+2026-01-16 19:33:55 - __main__ - INFO - run.py:36 - Database stats: 13 crops, 313 evaluations
+2026-01-16 19:33:55 - __main__ - INFO - run.py:120 - [OK] Database loaded: 13 crops available
+2026-01-16 19:33:55 - __main__ - INFO - run.py:163 - Creating main window...
+2026-01-16 19:33:58 - __main__ - INFO - run.py:167 - [OK] Application started successfully
+2026-01-16 19:33:58 - __main__ - INFO - run.py:168 - ======================================================================
+2026-01-16 19:52:50 - __main__ - INFO - run.py:188 - Application shutting down
+2026-01-16 19:56:31 - __main__ - INFO - run.py:146 - ======================================================================
+2026-01-16 19:56:31 - __main__ - INFO - run.py:147 - Starting SoilWise v1.0.0
+2026-01-16 19:56:31 - __main__ - INFO - run.py:148 - ======================================================================
+2026-01-16 19:56:32 - __main__ - INFO - run.py:28 - Initializing database...
+2026-01-16 19:56:32 - __main__ - INFO - run.py:32 - [OK] Database initialized: C:\Users\ACER LAPTOP\Documents\SoilWise\soilwise.db
+2026-01-16 19:56:32 - __main__ - INFO - run.py:36 - Database stats: 13 crops, 315 evaluations
+2026-01-16 19:56:32 - __main__ - INFO - run.py:120 - [OK] Database loaded: 13 crops available
+2026-01-16 19:56:32 - __main__ - INFO - run.py:163 - Creating main window...
+2026-01-16 19:56:35 - __main__ - INFO - run.py:167 - [OK] Application started successfully
+2026-01-16 19:56:35 - __main__ - INFO - run.py:168 - ======================================================================
+2026-01-16 20:07:59 - __main__ - INFO - run.py:188 - Application shutting down
+2026-01-16 20:08:12 - __main__ - INFO - run.py:146 - ======================================================================
+2026-01-16 20:08:12 - __main__ - INFO - run.py:147 - Starting SoilWise v1.0.0
+2026-01-16 20:08:12 - __main__ - INFO - run.py:148 - ======================================================================
+2026-01-16 20:08:12 - __main__ - INFO - run.py:28 - Initializing database...
+2026-01-16 20:08:12 - __main__ - INFO - run.py:32 - [OK] Database initialized: C:\Users\ACER LAPTOP\Documents\SoilWise\soilwise.db
+2026-01-16 20:08:12 - __main__ - INFO - run.py:36 - Database stats: 13 crops, 316 evaluations
+2026-01-16 20:08:12 - __main__ - INFO - run.py:120 - [OK] Database loaded: 13 crops available
+2026-01-16 20:08:12 - __main__ - INFO - run.py:163 - Creating main window...
+2026-01-16 20:08:14 - __main__ - INFO - run.py:167 - [OK] Application started successfully
+2026-01-16 20:08:14 - __main__ - INFO - run.py:168 - ======================================================================
+2026-01-16 20:09:11 - __main__ - INFO - run.py:188 - Application shutting down
+2026-01-18 22:52:19 - __main__ - INFO - run.py:146 - ======================================================================
+2026-01-18 22:52:19 - __main__ - INFO - run.py:147 - Starting SoilWise v1.0.0
+2026-01-18 22:52:19 - __main__ - INFO - run.py:148 - ======================================================================
+2026-01-18 22:52:20 - __main__ - INFO - run.py:28 - Initializing database...
+2026-01-18 22:52:20 - __main__ - INFO - run.py:32 - [OK] Database initialized: C:\Users\ACER LAPTOP\Documents\SoilWise\soilwise.db
+2026-01-18 22:52:20 - __main__ - INFO - run.py:36 - Database stats: 13 crops, 320 evaluations
+2026-01-18 22:52:20 - __main__ - INFO - run.py:120 - [OK] Database loaded: 13 crops available
+2026-01-18 22:52:20 - __main__ - INFO - run.py:163 - Creating main window...
+2026-01-18 22:52:22 - __main__ - INFO - run.py:167 - [OK] Application started successfully
+2026-01-18 22:52:22 - __main__ - INFO - run.py:168 - ======================================================================
+2026-01-18 23:13:15 - __main__ - INFO - run.py:188 - Application shutting down
+2026-01-19 09:29:16 - __main__ - INFO - run.py:146 - ======================================================================
+2026-01-19 09:29:16 - __main__ - INFO - run.py:147 - Starting SoilWise v1.0.0
+2026-01-19 09:29:16 - __main__ - INFO - run.py:148 - ======================================================================
+2026-01-19 09:29:16 - __main__ - INFO - run.py:28 - Initializing database...
+2026-01-19 09:29:16 - __main__ - INFO - run.py:32 - [OK] Database initialized: C:\Users\ACER LAPTOP\Documents\SoilWise\soilwise.db
+2026-01-19 09:29:16 - __main__ - INFO - run.py:36 - Database stats: 13 crops, 323 evaluations
+2026-01-19 09:29:16 - __main__ - INFO - run.py:120 - [OK] Database loaded: 13 crops available
+2026-01-19 09:29:16 - __main__ - INFO - run.py:163 - Creating main window...
+2026-01-19 09:29:19 - __main__ - INFO - run.py:167 - [OK] Application started successfully
+2026-01-19 09:29:19 - __main__ - INFO - run.py:168 - ======================================================================
+2026-01-19 09:29:55 - __main__ - INFO - run.py:188 - Application shutting down
+2026-01-19 09:52:40 - __main__ - INFO - run.py:146 - ======================================================================
+2026-01-19 09:52:40 - __main__ - INFO - run.py:147 - Starting SoilWise v1.0.0
+2026-01-19 09:52:40 - __main__ - INFO - run.py:148 - ======================================================================
+2026-01-19 09:52:40 - __main__ - INFO - run.py:28 - Initializing database...
+2026-01-19 09:52:40 - __main__ - INFO - run.py:32 - [OK] Database initialized: C:\Users\ACER LAPTOP\Documents\SoilWise\soilwise.db
+2026-01-19 09:52:40 - __main__ - INFO - run.py:36 - Database stats: 13 crops, 324 evaluations
+2026-01-19 09:52:40 - __main__ - INFO - run.py:120 - [OK] Database loaded: 13 crops available
+2026-01-19 09:52:40 - __main__ - INFO - run.py:163 - Creating main window...
+2026-01-19 09:52:43 - __main__ - INFO - run.py:167 - [OK] Application started successfully
+2026-01-19 09:52:43 - __main__ - INFO - run.py:168 - ======================================================================
+2026-01-19 10:04:23 - __main__ - INFO - run.py:188 - Application shutting down
+2026-01-19 10:04:29 - __main__ - INFO - run.py:146 - ======================================================================
+2026-01-19 10:04:29 - __main__ - INFO - run.py:147 - Starting SoilWise v1.0.0
+2026-01-19 10:04:29 - __main__ - INFO - run.py:148 - ======================================================================
+2026-01-19 10:04:29 - __main__ - INFO - run.py:28 - Initializing database...
+2026-01-19 10:04:29 - __main__ - INFO - run.py:32 - [OK] Database initialized: C:\Users\ACER LAPTOP\Documents\SoilWise\soilwise.db
+2026-01-19 10:04:29 - __main__ - INFO - run.py:36 - Database stats: 13 crops, 325 evaluations
+2026-01-19 10:04:29 - __main__ - INFO - run.py:120 - [OK] Database loaded: 13 crops available
+2026-01-19 10:04:29 - __main__ - INFO - run.py:163 - Creating main window...
+2026-01-19 10:04:31 - __main__ - INFO - run.py:167 - [OK] Application started successfully
+2026-01-19 10:04:31 - __main__ - INFO - run.py:168 - ======================================================================
+2026-01-19 10:05:56 - __main__ - INFO - run.py:188 - Application shutting down
+2026-01-19 10:07:16 - __main__ - INFO - run.py:146 - ======================================================================
+2026-01-19 10:07:16 - __main__ - INFO - run.py:147 - Starting SoilWise v1.0.0
+2026-01-19 10:07:16 - __main__ - INFO - run.py:148 - ======================================================================
+2026-01-19 10:07:16 - __main__ - INFO - run.py:28 - Initializing database...
+2026-01-19 10:07:16 - __main__ - INFO - run.py:32 - [OK] Database initialized: C:\Users\ACER LAPTOP\Documents\SoilWise\soilwise.db
+2026-01-19 10:07:16 - __main__ - INFO - run.py:36 - Database stats: 13 crops, 326 evaluations
+2026-01-19 10:07:16 - __main__ - INFO - run.py:120 - [OK] Database loaded: 13 crops available
+2026-01-19 10:07:16 - __main__ - INFO - run.py:163 - Creating main window...
+2026-01-19 10:07:18 - __main__ - INFO - run.py:167 - [OK] Application started successfully
+2026-01-19 10:07:18 - __main__ - INFO - run.py:168 - ======================================================================
+2026-01-19 10:07:46 - __main__ - INFO - run.py:188 - Application shutting down
+2026-01-19 10:08:31 - __main__ - INFO - run.py:146 - ======================================================================
+2026-01-19 10:08:31 - __main__ - INFO - run.py:147 - Starting SoilWise v1.0.0
+2026-01-19 10:08:31 - __main__ - INFO - run.py:148 - ======================================================================
+2026-01-19 10:08:31 - __main__ - INFO - run.py:28 - Initializing database...
+2026-01-19 10:08:31 - __main__ - INFO - run.py:32 - [OK] Database initialized: C:\Users\ACER LAPTOP\Documents\SoilWise\soilwise.db
+2026-01-19 10:08:31 - __main__ - INFO - run.py:36 - Database stats: 13 crops, 327 evaluations
+2026-01-19 10:08:31 - __main__ - INFO - run.py:120 - [OK] Database loaded: 13 crops available
+2026-01-19 10:08:31 - __main__ - INFO - run.py:163 - Creating main window...
+2026-01-19 10:08:32 - __main__ - INFO - run.py:167 - [OK] Application started successfully
+2026-01-19 10:08:32 - __main__ - INFO - run.py:168 - ======================================================================
+2026-01-19 10:11:12 - __main__ - INFO - run.py:188 - Application shutting down

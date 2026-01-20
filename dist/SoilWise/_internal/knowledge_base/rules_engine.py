@@ -55,26 +55,31 @@ class RulesEngine:
             # Define special cases for Oil Palm and Robusta Coffee
             special_crops = ["Oil Palm", "Robusta Coffee"]
             
+            # Check clay activity to determine if it's 16(-) or 16(+)
             if self.current_clay_activity == 'low':
-                # Low activity (1:1 clays - Kaolinite) → poor retention
+                # Low activity (1:1 clays - Kaolinite) → CEC 16(-)
                 if crop_name in special_crops:
-                    logger.debug(f"  ⚠️ {crop_name}: CEC=16 with LOW activity → S2 (0.85)")
-                    return (0.85, "S2", self._get_subclass_code(category))
-                else:
-                    logger.debug(f"  ⚠️ CEC=16 with LOW activity → S3 (0.60)")
-                    return (0.60, "S3", self._get_subclass_code(category))
-            
-            elif self.current_clay_activity == 'high':
-                # High activity (2:1 clays - Montmorillonite) → better retention
-                if crop_name in special_crops:
-                    logger.debug(f"  ⚠️ {crop_name}: CEC=16 with HIGH activity → S1 (0.95)")
+                    logger.debug(f"  ⚠️ {crop_name}: CEC=16(-) with LOW activity → S1 (0.95)")
                     return (0.95, "S1", self._get_subclass_code(category))
                 else:
-                    logger.debug(f"  ⚠️ CEC=16 with HIGH activity → S2 (0.85)")
+                    logger.debug(f"  ⚠️ Default crop: CEC=16(-) with LOW activity → S2 (0.85)")
                     return (0.85, "S2", self._get_subclass_code(category))
             
-            # If unknown, log warning and continue to normal evaluation
-            logger.warning(f"  ⚠️ CEC=16 but clay activity unknown for {crop_name}")
+            elif self.current_clay_activity == 'high':
+                # High activity (2:1 clays - Montmorillonite) → CEC 16(+)
+                if crop_name in special_crops:
+                    logger.debug(f"  ⚠️ {crop_name}: CEC=16(+) with HIGH activity → S2 (0.85)")
+                    return (0.85, "S2", self._get_subclass_code(category))
+                else:
+                    logger.debug(f"  ⚠️ Default crop: CEC=16(+) with HIGH activity → S3 (0.60)")
+                    return (0.60, "S3", self._get_subclass_code(category))
+            
+            else:
+                # If clay activity is unknown, we cannot determine direction
+                # Fall back to S2 (middle ground) and log warning
+                logger.warning(f"  ⚠️ CEC=16 but clay activity unknown for {crop_name} - using S2 (0.85)")
+                return (0.85, "S2", self._get_subclass_code(category))
+            
         
         # ✅ FIXED: Pass season parameter to get_parameter_requirement
         requirements = self.crop_rules.get_parameter_requirement(

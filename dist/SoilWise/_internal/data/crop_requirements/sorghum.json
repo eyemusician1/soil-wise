@@ -490,12 +490,20 @@
       }
     },
     "caco3_pct": {
-      "S1_0": {
+      "S1_0_high": {
         "range": [3.0, 20.0],
         "rating": 1.0
       },
-      "S1_1": {
+      "S1_0_low": {
+        "range": [2.0, 2.9],
+        "rating": 1.0
+      },
+      "S1_1_high": {
         "range": [20.1, 30.0],
+        "rating": 0.95
+      },
+      "S1_1_low": {
+        "range": [0.0, 1.9],
         "rating": 0.95
       },
       "S2": {
@@ -627,7 +635,7 @@
         "rating": 0.4
       },
       "N2_high": {
-        "range": [8.51, null],
+        "range": [8.6, null],
         "rating": 0.25
       }
     },

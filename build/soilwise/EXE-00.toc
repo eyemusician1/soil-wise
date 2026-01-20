@@ -66,10 +66,6 @@
    'C:\\Users\\ACER '
    'LAPTOP\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
    'PYSOURCE'),
-  ('pyi_rth_setuptools',
-   'C:\\Users\\ACER '
-   'LAPTOP\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_setuptools.py',
-   'PYSOURCE'),
   ('pyi_rth_pkgutil',
    'C:\\Users\\ACER '
    'LAPTOP\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
@@ -93,7 +89,7 @@
  [],
  False,
  False,
- 1768407298,
+ 1768837948,
  [('runw.exe',
    'C:\\Users\\ACER '
    'LAPTOP\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\bootloader\\Windows-64bit-intel\\runw.exe',

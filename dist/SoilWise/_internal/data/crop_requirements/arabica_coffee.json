@@ -5,11 +5,11 @@
   "seasons": null,
   "climate_requirements": {
     "annual_precipitation_mm": {
-      "S1_high": {"range": [1600, 1500], "rating": 1.0},
+      "S1_high": {"range": [1500, 1600], "rating": 1.0},
       "S1_low": {"range": [1400, 1500], "rating": 1.0},
-      "S1_1_high": {"range": [1800, 1599], "rating": 0.95},
+      "S1_1_high": {"range": [1599, 1800], "rating": 0.95},
       "S1_1_low": {"range": [1200, 1399], "rating": 0.95},
-      "S2": {"range": [2000, 1799], "rating": 0.85},
+      "S2": {"range": [1799, 2000], "rating": 0.85},
       "S2_low": {"range": [1000, 1199], "rating": 0.85},
       "S3_high": {"range": [2001, null], "rating": 0.60},
       "S3_low": {"range": [800, 999], "rating": 0.60},
@@ -117,9 +117,9 @@
   "physical_soil_requirements": {
     "texture": {
       "S1_0": {"values": ["C<60s", "Co", "SiCL", "CL"], "rating": 1.0},
-      "S2": {"values": ["C>60s", "SC"], "rating": 0.85},
-      "S3": {"values": ["SCL"], "rating": 0.60},
-      "N1": {"values": ["SL", "LfS"], "rating": 0.40},
+      "S1": {"values": ["C>60s", "SC"], "rating": 0.95},
+      "S2": {"values": ["SCL"], "rating": 0.85},
+      "S3": {"values": ["SL", "LfS"], "rating": 0.60},
       "N2": {"values": ["SiC", "Cm", "SiCm", "C>60v", "fS", "LcS", "cS", "S"], "rating": 0.25}
     },
     "coarse_fragments_pct": {
@@ -181,6 +181,7 @@
       "S2_low": {"range": [6.5, 7.4], "rating": 0.85},
       "S3_high": {"range": [5.2, 5.3], "rating": 0.60},
       "S3_low": {"range": [7.3, 7.8], "rating": 0.60},
+      "N2_high": {"range": [null, 5.1], "rating": 0.4},
       "N2_extreme": {"range": [7.9, null], "rating": 0.25}
     },
     "organic_carbon_pct": {

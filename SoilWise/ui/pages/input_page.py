@@ -825,13 +825,21 @@ class InputPage(QWidget):
         """Create clay activity dropdown (initially hidden)"""
         selector = NoWheelComboBox()
         selector.addItems([
-            "Low activity (1:1 clays - Kaolinite) (<16(-))",
-            "High activity (2:1 clays - Montmorillonite (<16(+))"
+            "Low activity (1:1 clays - Kaolinite) → Treats as 16(-)",
+            "High activity (2:1 clays - Montmorillonite) → Treats as 16(+)"
         ])
         selector.setToolTip(
-            "When CEC ≤16, specify clay type:\n"
-            "• Low (1:1): Kaolinite, Halloysite - Poor nutrient retention\n"
-            "• High (2:1): Montmorillonite, Vermiculite - Better retention"
+            "When CEC = 16, specify clay mineralogy:\n\n"
+            "Low Activity (1:1 clays - Kaolinite, Halloysite):\n"
+            "  • Treats CEC as 16(-) - approaching from below\n"
+            "  • Most crops: S2 (0.85 rating)\n"
+            "  • Oil Palm & Robusta Coffee: S1 (0.95 rating)\n"
+            "  • Poor nutrient retention\n\n"
+            "High Activity (2:1 clays - Montmorillonite, Vermiculite):\n"
+            "  • Treats CEC as 16(+) - approaching from above\n"
+            "  • Most crops: S3 (0.60 rating)\n"
+            "  • Oil Palm & Robusta Coffee: S2 (0.85 rating)\n"
+            "  • Better nutrient retention but can cause problems"
         )
         selector.setMinimumHeight(40)
         selector.setStyleSheet("""
@@ -861,7 +869,7 @@ class InputPage(QWidget):
                 margin-right: 8px;
             }
         """)
-        selector.hide()  #
+        selector.hide()
         return selector
 
     def on_cec_value_changed(self, value_text):
@@ -1467,7 +1475,8 @@ class InputPage(QWidget):
             'SiCs': 'Silty Clay smectitic',
             'SiL': 'Silt Loam',
             'cS': 'coarse Sand',
-            'fS': 'fine Sand'
+            'fS': 'fine Sand',
+            'Si': 'Silt'
         }
         
         texture_options = {
@@ -1505,7 +1514,7 @@ class InputPage(QWidget):
             
             "Pineapple": [
                 'SCL', 'L', 'SL', 'SiL', 'SiCL', 'SC', 'LfS', 'LS', 'Co',
-                'C<60v', 'C<60s', 'C>60s', 'SiC', 'fS', 'Cm', 'SiCm'
+                'C<60v', 'C<60s', 'C>60s', 'SiC', 'fS', 'Cm', 'SiCm', 'Si'
             ],
             "Sorghum": [
                 'C<60s', 'SiC', 'Co', 'SiCL', 'Si', 'SiL', 'SC', 'C<60v',

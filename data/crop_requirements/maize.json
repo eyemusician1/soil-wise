@@ -21,7 +21,7 @@
             "rating": 0.95
           },
           "S1_1_high": {
-            "range": [900.1, 1200.0],
+            "range": [901, 1200],
             "rating": 0.95
           },
           "S2_low": {
@@ -29,7 +29,7 @@
             "rating": 0.85
           },
           "S2_high": {
-            "range": [1200.1, 1600.0],
+            "range": [1201, 1600.0],
             "rating": 0.85
           },
           "S3_low": {
@@ -37,7 +37,7 @@
             "rating": 0.6
           },
           "S3_high": {
-            "range": [1600.1, null],
+            "range": [1601, null],
             "rating": 0.6
           },
           "N2": {
@@ -136,7 +136,7 @@
             "rating": 0.95
           },
           "S1_1_high": {
-            "range": [900.1, 1200.0],
+            "range": [901, 1200.0],
             "rating": 0.95
           },
           "S2_low": {
@@ -144,7 +144,7 @@
             "rating": 0.85
           },
           "S2_high": {
-            "range": [1200.1, 1600.0],
+            "range": [1201, 1600.0],
             "rating": 0.85
           },
           "S3_low": {
@@ -152,7 +152,7 @@
             "rating": 0.6
           },
           "S3_high": {
-            "range": [1600.1, null],
+            "range": [1601, null],
             "rating": 0.6
           },
           "N2": {
@@ -251,7 +251,7 @@
             "rating": 0.95
           },
           "S1_1_high": {
-            "range": [900.1, 1200.0],
+            "range": [901, 1200.0],
             "rating": 0.95
           },
           "S2_low": {
@@ -259,7 +259,7 @@
             "rating": 0.85
           },
           "S2_high": {
-            "range": [1200.1, 1600.0],
+            "range": [1201, 1600.0],
             "rating": 0.85
           },
           "S3_low": {
@@ -267,7 +267,7 @@
             "rating": 0.6
           },
           "S3_high": {
-            "range": [1600.1, null],
+            "range": [1601, null],
             "rating": 0.6
           },
           "N2": {
@@ -469,16 +469,20 @@
   "physical_soil_requirements": {
     "texture": {
       "S1_0": {
-        "values": ["C<60s", "Co", "C<60v", "SC", "SiCL", "CL"],
+        "values": ["C<60s", "Co", "C<60v", "SiC", "SiCL", "Si", "SiL", "CL"],
         "rating": 1.0
       },
       "S1_1": {
-        "values": ["C>60v", "SCL"],
+        "values": ["C<60v", "SC", "C>60s", "L", "SCL"],
         "rating": 0.95
       },
       "S2": {
-        "values": ["C>60", "SL", "LfS", "S", "LcS"],
+        "values": ["C>60v", "SL", "LfS", "LS"],
         "rating": 0.85
+      },
+      "S3": {
+        "values": ["fS", "S", "LcS"],
+        "rating": 0.6
       },
       "N2": {
         "values": ["Cm", "SiCm", "cS"],
@@ -534,16 +538,20 @@
         "range": [0.0, 6.0],
         "rating": 1.0
       },
-      "S2": {
+      "S1": {
         "range": [6.1, 15.0],
+        "rating": 0.95
+      },
+      "S2": {
+        "range": [15.1, 25.0],
         "rating": 0.85
       },
       "S3": {
-        "range": [15.1, 25.0],
+        "range": [25.1, 35.0],
         "rating": 0.6
       },
       "N2": {
-        "range": [25.1, null],
+        "range": [35.1, null],
         "rating": 0.25
       }
     },
@@ -552,16 +560,20 @@
         "range": [0.0, 2.0],
         "rating": 1.0
       },
-      "S2": {
+      "S1": {
         "range": [2.1, 4.0],
+        "rating": 0.95
+      },
+      "S2": {
+        "range": [4.1, 10.0],
         "rating": 0.85
       },
       "S3": {
-        "range": [4.1, 10.0],
+        "range": [10.1, 20.0],
         "rating": 0.6
       },
       "N2": {
-        "range": [10.1, null],
+        "range": [20.1, null],
         "rating": 0.25
       }
     }
@@ -609,7 +621,7 @@
     },
     "sum_basic_cations_cmol_kg": {
       "S1_0": {
-        "range": [8.01, null],
+        "range": [8.1, null],
         "rating": 1.0
       },
       "S1_1": {
@@ -617,7 +629,7 @@
         "rating": 0.95
       },
       "S2": {
-        "range": [3.5, 4.99],
+        "range": [3.5, 4.9],
         "rating": 0.85
       },
       "S3": {
@@ -696,12 +708,16 @@
         "range": [0.0, 2.0],
         "rating": 1.0
       },
-      "S2": {
+      "S1": {
         "range": [2.1, 4.0],
+        "rating": 0.95
+      },
+      "S2": {
+        "range": [4.1, 6.0],
         "rating": 0.85
       },
       "S3": {
-        "range": [4.1, 8.0],
+        "range": [6.1, 8.0],
         "rating": 0.6
       },
       "N1": {
@@ -718,17 +734,17 @@
         "range": [0.0, 8.0],
         "rating": 1.0
       },
-      "S2": {
+      "S1": {
         "range": [8.1, 15.0],
+        "rating": 0.95
+      },
+      "S2": {
+        "range": [15.1, 20.0],
         "rating": 0.85
       },
       "S3": {
-        "range": [15.1, 20.0],
-        "rating": 0.6
-      },
-      "N1": {
         "range": [20.1, 25.0],
-        "rating": 0.4
+        "rating": 0.6
       },
       "N2": {
         "range": [25.1, null],

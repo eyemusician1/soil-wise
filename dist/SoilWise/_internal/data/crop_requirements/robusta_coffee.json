@@ -118,7 +118,7 @@
       "N2": {"range": [55.1, null], "rating": 0.25}
     },
     "soil_depth_cm": {
-      "S1_0": {"range": [200.01, null], "rating": 1.0},
+      "S1_0": {"range": [200.1, null], "rating": 1.0},
       "S1_1": {"range": [150.0, 200.0], "rating": 0.95},
       "S2": {"range": [100.0, 149.9], "rating": 0.85},
       "S3": {"range": [50.0, 99.9], "rating": 0.60},
@@ -132,7 +132,7 @@
     "gypsum_pct": {
       "S1_0": {"range": [0.0, 0.0], "rating": 1.0},
       "S3": {"range": [0.1, 0.5], "rating": 0.60},
-      "N2": {"range": [0.4, null], "rating": 0.25}
+      "N2": {"range": [0.6, null], "rating": 0.25}
     }
   },
   "soil_fertility_requirements": {
@@ -147,7 +147,7 @@
       "S2": {"range": [null, 19.9], "rating": 0.85}
     },
     "sum_basic_cations_cmol_kg": {
-      "S1_0": {"range": [4.01, null], "rating": 1.0},
+      "S1_0": {"range": [4.1, null], "rating": 1.0},
       "S1_1": {"range": [2.8, 4.0], "rating": 0.95},
       "S2": {"range": [1.6, 2.79], "rating": 0.85},
       "S3": {"range": [null, 1.59], "rating": 0.60}
