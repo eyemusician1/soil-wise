@@ -5,15 +5,15 @@
   "seasons": null,
   "climate_requirements": {
     "annual_precipitation_mm": {
-      "S1_0": {"range": [1800, null], "rating": 1.0},
-      "S1_1": {"range": [1500, 1799], "rating": 0.95},
+      "S1_0": {"range": [1801, null], "rating": 1.0},
+      "S1_1": {"range": [1500, 1800], "rating": 0.95},
       "S2": {"range": [1250, 1499], "rating": 0.85},
       "S3": {"range": [1000, 1249], "rating": 0.60},
       "N2": {"range": [null, 1000], "rating": 0.25}
     },
     "mean_annual_temp_c": {
-      "S1_0": {"range": [22.0, null], "rating": 1.0},
-      "S1_1": {"range": [18.0, 21.9], "rating": 0.95},
+      "S1_0": {"range": [22.1, null], "rating": 1.0},
+      "S1_1": {"range": [18.0, 22.0], "rating": 0.95},
       "S2": {"range": [16.0, 17.9], "rating": 0.85},
       "S3": {"range": [14.0, 15.9], "rating": 0.60},
       "N2": {"range": [null, 13.9], "rating": 0.25}
@@ -95,8 +95,8 @@
       "N2": {"range": [55.1, null], "rating": 0.25}
     },
     "soil_depth_cm": {
-      "S1_0": {"range": [100.0, null], "rating": 1.0},
-      "S1_1": {"range": [75.0, 99.9], "rating": 0.95},
+      "S1_0": {"range": [100.1, null], "rating": 1.0},
+      "S1_1": {"range": [75.0, 100.0], "rating": 0.95},
       "S2": {"range": [50.0, 74.9], "rating": 0.85},
       "S3": {"range": [25.0, 49.9], "rating": 0.60},
       "N2": {"range": [null, 24.9], "rating": 0.25}
@@ -118,8 +118,8 @@
   },
   "soil_fertility_requirements": {
     "apparent_cec_cmol_kg_clay": {
-      "S1_0": {"range": [24.0, null], "rating": 1.0},
-      "S1_1": {"range": [16.1, 23.9], "rating": 0.95},
+      "S1_0": {"range": [24.1, null], "rating": 1.0},
+      "S1_1": {"range": [16.1, 24.0], "rating": 0.95},
       "S2": {"range": [null, 16.0], "rating": 0.85},
       "S3": {"range": [null, 16.0], "rating": 0.60}
     },

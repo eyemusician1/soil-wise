@@ -9,7 +9,7 @@
       "S1_low": {"range": [1400, 1500], "rating": 1.0},
       "S1_1_high": {"range": [1599, 1800], "rating": 0.95},
       "S1_1_low": {"range": [1200, 1399], "rating": 0.95},
-      "S2": {"range": [1799, 2000], "rating": 0.85},
+      "S2": {"range": [1801, 2000], "rating": 0.85},
       "S2_low": {"range": [1000, 1199], "rating": 0.85},
       "S3_high": {"range": [2001, null], "rating": 0.60},
       "S3_low": {"range": [800, 999], "rating": 0.60},
@@ -63,7 +63,7 @@
       "S3_high": {"range": [80.1, 90.0], "rating": 0.60},
       "S3_low": {"range": [20.0, 29.9], "rating": 0.60},
       "N2_high": {"range": [90.1, null], "rating": 0.25},
-      "N2_extreme_low": {"range": [null, 29.9], "rating": 0.25}
+      "N2_extreme_low": {"range": [null, 19.9], "rating": 0.25}
     },
     "n_over_N_5_driest_months": {
       "S1_0": {"range": [0.65, null], "rating": 1.0},
@@ -102,7 +102,7 @@
       "S1_0": {"values": ["Fo"], "rating": 1.0},
       "S1_1": {"values": ["Fo"], "rating": 0.95},
       "S2": {"values": ["Fo"], "rating": 0.85},
-      "S3": {"values": ["F1"], "rating": 0.60},
+      "S3": {"values": ["Fo"], "rating": 0.60},
       "N2": {"values": ["F1+"], "rating": 0.25}
     },
     "drainage": {
@@ -111,13 +111,14 @@
       "S1_2": {"values": ["good_gw_100_150"], "rating": 0.95},
       "S2": {"values": ["moderate"], "rating": 0.85},
       "S3": {"values": ["imperfect"], "rating": 0.60},
-      "N2": {"values": ["poor_drainable", "poor_not_drainable"], "rating": 0.25}
+      "N1": {"values": ["poor_drainable"], "rating": 0.40},
+      "N2": {"values": ["poor_not_drainable"], "rating": 0.25}
     }
   },
   "physical_soil_requirements": {
     "texture": {
       "S1_0": {"values": ["C<60s", "Co", "SiCL", "CL"], "rating": 1.0},
-      "S1": {"values": ["C>60s", "SC"], "rating": 0.95},
+      "S1": {"values": ["C>60s", "SC", "L"], "rating": 0.95},
       "S2": {"values": ["SCL"], "rating": 0.85},
       "S3": {"values": ["SL", "LfS"], "rating": 0.60},
       "N2": {"values": ["SiC", "Cm", "SiCm", "C>60v", "fS", "LcS", "cS", "S"], "rating": 0.25}
@@ -130,8 +131,8 @@
       "N2": {"range": [55.1, null], "rating": 0.25}
     },
     "soil_depth_cm": {
-      "S1_0": {"range": [200.0, null], "rating": 1.0},
-      "S1_1": {"range": [150.0, 199.9], "rating": 0.95},
+      "S1_0": {"range": [200.1, null], "rating": 1.0},
+      "S1_1": {"range": [150.0, 200.0], "rating": 0.95},
       "S2": {"range": [100.0, 149.9], "rating": 0.85},
       "S3": {"range": [50.0, 99.9], "rating": 0.60},
       "N2": {"range": [null, 49.9], "rating": 0.25}
@@ -159,8 +160,8 @@
       "S3": {"range": [null, 16.0], "rating": 0.60}
     },
     "base_saturation_pct": {
-      "S1_0": {"range": [80.0, null], "rating": 1.0},
-      "S1_1": {"range": [50.0, 79.9], "rating": 0.95},
+      "S1_0": {"range": [80.1, null], "rating": 1.0},
+      "S1_1": {"range": [50.0, 80.0], "rating": 0.95},
       "S2": {"range": [35.0, 49.9], "rating": 0.85},
       "S3": {"range": [20.0, 34.9], "rating": 0.60},
       "N2": {"range": [null, 19.9], "rating": 0.25}

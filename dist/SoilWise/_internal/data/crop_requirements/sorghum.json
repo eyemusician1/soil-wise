@@ -391,7 +391,7 @@
         "rating": 0.6
       },
       "N2": {
-        "values": ["F3+"],
+        "values": ["F3+", "F3"],
         "rating": 0.25
       }
     },
@@ -641,11 +641,11 @@
     },
     "organic_carbon_pct": {
       "S1_0": {
-        "range": [1.5, null],
+        "range": [1.6, null],
         "rating": 1.0
       },
       "S1_1": {
-        "range": [0.8, 1.49],
+        "range": [0.8, 1.5],
         "rating": 0.95
       },
       "S2": {

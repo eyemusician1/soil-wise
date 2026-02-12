@@ -4,7 +4,6 @@
   "seasonal": false,
   "growing_cycle_days": "270-2100",
   "climate_requirements": {
-  "climate_requirements": {
   "annual_precipitation_mm": {
     "S1_0": {"range": [1500, 2500], "rating": 1.0},
     "S1_1_high": {"range": [2501, 3000], "rating": 0.95},
@@ -39,7 +38,6 @@
     "N1": {"range": [50, 54], "rating": 0.4},
     "N2": {"range": [null, 49], "rating": 0.25}
   }
-}
 },
   "topography_requirements": {
     "slope_pct": {
@@ -122,7 +120,7 @@
         "rating": 0.6
       },
       "N2": {
-        "values": ["F2+"],
+        "values": ["F2+", "F2"],
         "rating": 0.25
       }
     },

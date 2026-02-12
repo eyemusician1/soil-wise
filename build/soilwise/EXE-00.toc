@@ -89,7 +89,7 @@
  [],
  False,
  False,
- 1768837948,
+ 1769521079,
  [('runw.exe',
    'C:\\Users\\ACER '
    'LAPTOP\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\bootloader\\Windows-64bit-intel\\runw.exe',

@@ -7,7 +7,7 @@
     "annual_precipitation_mm": {
       "S1_0_high": {"range": [1800, 1900], "rating": 1.0},
       "S1_0_low": {"range": [1901, 2000], "rating": 1.0},
-      "S1_1_high": {"range": [1600, 1800], "rating": 0.95},
+      "S1_1_high": {"range": [1600, 1799], "rating": 0.95},
       "S1_1_low": {"range": [2001, 2500], "rating": 0.95},
       "S2_low": {"range": [1400, 1599], "rating": 0.85},
       "S2_high": {"range": [2501, 3500], "rating": 0.85},
@@ -41,11 +41,15 @@
       "N2": {"range": [null, 9.9], "rating": 0.25}
     },
     "mean_relative_humidity_driest_month_pct": {
-      "S1_0": {"range": [45.0, 55.0], "rating": 1.0},
-      "S1": {"range": [40.0, 44.9], "rating": 0.95},
-      "S2": {"range": [35.0, 39.9], "rating": 0.85},
-      "S3": {"range": [30.0, 34.9], "rating": 0.6},
-      "N1": {"range": [null, 30.1], "rating": 0.40}
+      "S1_0": {"range": [45.0, 60.0], "rating": 1.0},
+      "S1_low": {"range": [59.9, 65.0], "rating": 0.95},
+      "S1_high": {"range": [40.0, 44.9], "rating": 0.95},
+      "S2_low": {"range": [64.9, 75.0], "rating": 0.85},
+      "S2_high": {"range": [35.0, 39.9], "rating": 0.85},
+      "S3_low": {"range": [74.9, 85.0], "rating": 0.6},
+      "S3_high": {"range": [30.0, 34.9], "rating": 0.6},
+      "N1_low": {"range": [null, 30.1], "rating": 0.40},
+      "N1_high": {"range": [85.1, null], "rating": 0.40}
     },
     "dry_season_length_months": {
       "S1_0": {"range": [0.0, 1.0], "rating": 1.0},
@@ -79,7 +83,7 @@
         "rating": 0.6
       },
       "N2": {
-        "values": ["F2+"],
+        "values": ["F2+", "F2"],
         "rating": 0.25
       }
     },
@@ -127,7 +131,7 @@
       "N2": {"range": [55.1, null], "rating": 0.25}
     },
     "soil_depth_cm": {
-      "S1_0": {"range": [200.0, null], "rating": 1.0},
+      "S1_0": {"range": [200.1, null], "rating": 1.0},
       "S1_1": {"range": [150.0, 199.9], "rating": 0.95},
       "S2": {"range": [100.0, 149.9], "rating": 0.85},
       "S3": {"range": [50.0, 99.9], "rating": 0.6},
@@ -185,7 +189,7 @@
       "S1_0": {"range": [2.4, null], "rating": 1.0},
       "S1_1": {"range": [1.5, 2.3], "rating": 0.95},
       "S2": {"range": [0.8, 1.4], "rating": 0.85},
-      "S3": {"range": [null, 0.8], "rating": 0.6}
+      "S3": {"range": [null, 0.7], "rating": 0.6}
     }
   },
   

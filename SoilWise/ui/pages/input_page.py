@@ -145,7 +145,7 @@ class InputPage(QWidget):
             "F1 - Occasional flooding",
             "F2 - Frequent flooding",
             "F3 - Very frequent flooding",
-            "F1+ - Severe flooding"
+            "F1+, F2+, F3+ - Severe flooding"
         ]
 
         self._cached_default_drainage_options = [
@@ -169,6 +169,7 @@ class InputPage(QWidget):
 
         self._current_drainage_options = self._cached_default_drainage_options.copy()
         self._current_texture_options = self._cached_default_texture_options.copy()
+        self._current_flooding_options = self._cached_flooding_options.copy()
 
         # Initialize evaluation engine
         self.evaluator = None
@@ -493,7 +494,8 @@ class InputPage(QWidget):
         # === UPDATE BOTH DRAINAGE AND TEXTURE OPTIONS ===
         if crop_name != "Select a crop...":
             self.update_drainage_options(crop_name)
-            self.update_texture_options(crop_name)  # ← ADD THIS LINE
+            self.update_texture_options(crop_name)
+            self.update_flooding_options(crop_name)  
         # ================================================
         
         if (self.current_soil_crop and crop_name and 
@@ -1518,7 +1520,7 @@ class InputPage(QWidget):
             ],
             "Sorghum": [
                 'C<60s', 'SiC', 'Co', 'SiCL', 'Si', 'SiL', 'SC', 'C<60v',
-                'C>60s', 'L', 'SCL', 'C>60v', 'SL', 'LfS', 'LS', 'fS', 'LcS'
+                'C>60s', 'L', 'SCL', 'C>60v', 'SL', 'LfS', 'LS', 'fS', 'LcS', 'Si'
             ],
             "Sugarcane": [
                 'C<60s', 'SiC', 'Co', 'SiL', 'Si', 'SiCL', 'CL', 'C>60v',
@@ -1572,6 +1574,134 @@ class InputPage(QWidget):
                     self.texture_input.setCurrentIndex(i)
                     break
 
+    def update_flooding_options(self, crop_name):
+        """
+        Update flooding dropdown based on selected crop requirements.
+        Each crop has specific flooding tolerance levels.
+        """
+        
+        # Define crop-specific flooding options based on crop requirements
+        flooding_options = {
+            'Arabica Coffee': [
+                "Select flooding class...",
+                "Fo - No flooding",
+                "Fo(1) - Occasional flooding",
+                "Fo(2) - Frequent flooding",
+                "Fo(3) - Very frequent flooding",
+                "F1+ - Severe flooding",
+                
+            ],
+            'Banana': [
+                "Select flooding class...",
+                "Fo - No flooding",
+                "F1 - Occasional flooding",
+                "F2 - Frequent flooding",
+                "F3+ - Severe flooding"
+            ],
+            'Cocoa': [
+                "Select flooding class...",
+                "Fo - No flooding",
+                "F1 - Frequent flooding",
+                "F2+ - Severe flooding"
+            ],
+            'Cabbage': [
+                "Select flooding class...",
+                "Fo - No flooding",
+                "F1+ - Severe flooding"
+            ],
+            'Carrots': [
+                "Select flooding class...",
+                "Fo - No flooding",
+                "F1+ - Several flooding"
+            ],
+            'Robusta Coffee': [
+                "Select flooding class...",
+                "Fo - No flooding",
+                "Fo(1) - Moderate flooding",
+                "Fo(2) - Occasional flooding",
+                "F1 - Frequent flooding",
+                "F2+ - Severe flooding"
+            ],
+            'Maize': [
+                "Select flooding class...",
+                "Fo - No flooding",
+                "F1 - Frequent flooding",
+                "F2+ - Severe flooding"
+            ],
+            'Oil Palm': [
+                "Select flooding class...",
+                "Fo - No flooding",
+                "Fo(1) - Moderate flooding",
+                "F1 - Occasional flooding",
+                "F2 - Frequent flooding",
+                "F3+ - Severe flooding"
+            ],
+            'Pineapple': [
+                "Select flooding class...",
+                "Fo - No flooding",
+                "F1+ - Severe flooding"
+            ],
+            'Sorghum': [
+                "Select flooding class...",
+                "Fo - No flooding",
+                "F1 - Occasional flooding",
+                "F2 - Frequent flooding",
+                "F3+ - Severe flooding"
+            ],
+            'Sugarcane': [
+                "Select flooding class...",
+                "Fo - No flooding",
+                "F1 - Frequent flooding",
+                "F2+ - Severe flooding"
+            ],
+            'Sweet Potato': [
+                "Select flooding class...",
+                "Fo - No flooding",
+                "F1 - Frequent flooding",
+                "F2+ - Severe flooding"
+            ],
+            'Tomato': [
+                "Select flooding class...",
+                "Fo - No flooding",
+                "F1 - Frequent flooding",
+                "F2+ - Severe flooding"
+            ]
+        }
+        
+        # Default options for crops not in the mapping
+        default_options = [
+            "Select flooding class...",
+            "Fo - No flooding",
+            "F1 - Occasional flooding",
+            "F2 - Frequent flooding",
+            "F3 - Very frequent flooding",
+            "F3+ - Severe flooding"
+        ]
+        
+        # Check if flooding input exists
+        if not hasattr(self, 'flooding_input') or not self.flooding_input:
+            return
+        
+        # Save current selection before updating
+        current_code = self.get_flooding_code()
+        
+        # Get options for this crop or use defaults
+        options = flooding_options.get(crop_name, default_options)
+        
+        # Cache the current flooding options for this crop
+        self._current_flooding_options = options.copy()
+        
+        # Update the dropdown
+        self.flooding_input.clear()
+        self.flooding_input.addItems(options)
+        
+        # Restore previous selection if it's valid for this crop
+        if current_code:
+            for i in range(self.flooding_input.count()):
+                item_text = self.flooding_input.itemText(i)
+                if item_text.startswith(current_code + " -"):
+                    self.flooding_input.setCurrentIndex(i)
+                    break
 
     def collect_form_data(self):
         """
@@ -1862,7 +1992,7 @@ class InputPage(QWidget):
         # Reset flooding dropdown
         if hasattr(self, 'flooding_input') and self.flooding_input:
             if self.flooding_input.count() == 0:
-                self.flooding_input.addItems(self._cached_flooding_options)
+                self.flooding_input.addItems(self._current_flooding_options)  
             self.flooding_input.setCurrentIndex(0)
 
         # ✅ FIXED: Reset site dropdown (was causing grayed-out issue)

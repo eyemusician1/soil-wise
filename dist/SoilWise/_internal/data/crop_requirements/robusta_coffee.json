@@ -91,7 +91,7 @@
       "S1_1": {"values": ["Fo"], "rating": 0.95},
       "S2": {"values": ["Fo"], "rating": 0.85},
       "S3": {"values": ["F1"], "rating": 0.60},
-      "N2": {"values": ["F2+"], "rating": 0.25}
+      "N2": {"values": ["F2+", "F2"], "rating": 0.25}
     },
     "drainage": {
       "S1_0": {"values": ["good", "good_gw_over_150"], "rating": 1.0},
@@ -132,7 +132,7 @@
     "gypsum_pct": {
       "S1_0": {"range": [0.0, 0.0], "rating": 1.0},
       "S3": {"range": [0.1, 0.5], "rating": 0.60},
-      "N2": {"range": [0.6, null], "rating": 0.25}
+      "N2": {"range": [0.4, null], "rating": 0.25}
     }
   },
   "soil_fertility_requirements": {

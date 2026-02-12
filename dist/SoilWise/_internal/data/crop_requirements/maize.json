@@ -435,7 +435,7 @@
         "rating": 0.6
       },
       "N2": {
-        "values": ["F2+"],
+        "values": ["F2+", "F2"],
         "rating": 0.25
       }
     },
@@ -614,9 +614,9 @@
         "range": [20.0, 34.9],
         "rating": 0.6
       },
-      "N2": {
+      "N1": {
         "range": [null, 19.9],
-        "rating": 0.25
+        "rating": 0.4
       }
     },
     "sum_basic_cations_cmol_kg": {

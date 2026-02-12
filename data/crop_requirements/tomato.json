@@ -17,16 +17,16 @@
           "N2_low": {"range": [null, 199.9], "rating": 0.25}
         },
         "mean_annual_temp_c": {
-          "S1_0": {"range": [22.0, 24.0], "rating": 1.0},
-          "S1_1": {"range": [20.0, 21.9], "rating": 0.95},
-          "S1_2": {"range": [24.1, 26.0], "rating": 0.95},
-          "S2_low": {"range": [18.0, 19.9], "rating": 0.85},
+          "S1_0": {"range": [20.0, 24.0], "rating": 1.0},
+          "S1_1_low": {"range": [18.0, 19.9], "rating": 0.95},
+          "S1_1_high": {"range": [24.1, 26.0], "rating": 0.95},
+          "S2_low": {"range": [16.0, 17.9], "rating": 0.85},
           "S2_high": {"range": [26.1, 30.0], "rating": 0.85},
-          "S3_low": {"range": [16.0, 17.9], "rating": 0.60},
+          "S3_low": {"range": [13.0, 15.9], "rating": 0.60},
           "S3_high": {"range": [30.1, 35.0], "rating": 0.60},
-          "N1_low": {"range": [13.0, 15.9], "rating": 0.40},
           "N2_low": {"range": [null, 12.9], "rating": 0.25},
           "N2_high": {"range": [35.1, null], "rating": 0.25}
+
         },
         "mean_temp_germination_c": {
           "S1_0": {"range": [22.0, 26.0], "rating": 1.0},
@@ -63,13 +63,13 @@
           "N1": {"range": [11.1, null], "rating": 0.40}
         },
         "mean_relative_humidity_driest_month_pct": {
-          "S1_0": {"range": [45.0, 60.0], "rating": 1.0},
-          "S1_1": {"range": [30.0, 44.9], "rating": 0.95},
-          "S1_2": {"range": [60.1, 80.0], "rating": 0.95},
-          "S2_low": {"range": [24.0, 29.9], "rating": 0.85},
+          "S1_0": {"range": [30.0, 60.0], "rating": 1.0},
+          "S1_1_low": {"range": [24.0, 29.9], "rating": 0.95},
+          "S1_1_high": {"range": [60.1, 80.0], "rating": 0.95},
+          "S2_low": {"range": [20.0, 23.9], "rating": 0.85},
           "S2_high": {"range": [80.1, 90.0], "rating": 0.85},
-          "S3_high": {"range": [90.1, null], "rating": 0.60},
-          "N1": {"range": [null, 23.9], "rating": 0.40}
+          "S3_low": {"range": [null, 19.9], "rating": 0.60},
+          "S3_high": {"range": [90.1, null], "rating": 0.60}
         }
       }
     },
@@ -87,14 +87,13 @@
           "N2_low": {"range": [null, 199.9], "rating": 0.25}
         },
         "mean_annual_temp_c": {
-          "S1_0": {"range": [22.0, 24.0], "rating": 1.0},
-          "S1_1": {"range": [20.0, 21.9], "rating": 0.95},
-          "S1_2": {"range": [24.1, 26.0], "rating": 0.95},
-          "S2_low": {"range": [18.0, 19.9], "rating": 0.85},
+          "S1_0": {"range": [20.0, 24.0], "rating": 1.0},
+          "S1_1_low": {"range": [18.0, 19.9], "rating": 0.95},
+          "S1_1_high": {"range": [24.1, 26.0], "rating": 0.95},
+          "S2_low": {"range": [16.0, 17.9], "rating": 0.85},
           "S2_high": {"range": [26.1, 30.0], "rating": 0.85},
-          "S3_low": {"range": [16.0, 17.9], "rating": 0.60},
+          "S3_low": {"range": [13.0, 15.9], "rating": 0.60},
           "S3_high": {"range": [30.1, 35.0], "rating": 0.60},
-          "N1_low": {"range": [13.0, 15.9], "rating": 0.40},
           "N2_low": {"range": [null, 12.9], "rating": 0.25},
           "N2_high": {"range": [35.1, null], "rating": 0.25}
         },
@@ -133,13 +132,13 @@
           "N1": {"range": [11.1, null], "rating": 0.40}
         },
         "mean_relative_humidity_driest_month_pct": {
-          "S1_0": {"range": [45.0, 60.0], "rating": 1.0},
-          "S1_1": {"range": [30.0, 44.9], "rating": 0.95},
-          "S1_2": {"range": [60.1, 80.0], "rating": 0.95},
-          "S2_low": {"range": [24.0, 29.9], "rating": 0.85},
+          "S1_0": {"range": [30.0, 60.0], "rating": 1.0},
+          "S1_1_low": {"range": [24.0, 29.9], "rating": 0.95},
+          "S1_1_high": {"range": [60.1, 80.0], "rating": 0.95},
+          "S2_low": {"range": [20.0, 23.9], "rating": 0.85},
           "S2_high": {"range": [80.1, 90.0], "rating": 0.85},
-          "S3_high": {"range": [90.1, null], "rating": 0.60},
-          "N1": {"range": [null, 23.9], "rating": 0.40}
+          "S3_low": {"range": [null, 19.9], "rating": 0.60},
+          "S3_high": {"range": [90.1, null], "rating": 0.60}
         }
       }
     },
@@ -157,14 +156,13 @@
           "N2_low": {"range": [null, 199.9], "rating": 0.25}
         },
         "mean_annual_temp_c": {
-          "S1_0": {"range": [22.0, 24.0], "rating": 1.0},
-          "S1_1": {"range": [20.0, 21.9], "rating": 0.95},
-          "S1_2": {"range": [24.1, 26.0], "rating": 0.95},
-          "S2_low": {"range": [18.0, 19.9], "rating": 0.85},
+          "S1_0": {"range": [20.0, 24.0], "rating": 1.0},
+          "S1_1_low": {"range": [18.0, 19.9], "rating": 0.95},
+          "S1_1_high": {"range": [24.1, 26.0], "rating": 0.95},
+          "S2_low": {"range": [16.0, 17.9], "rating": 0.85},
           "S2_high": {"range": [26.1, 30.0], "rating": 0.85},
-          "S3_low": {"range": [16.0, 17.9], "rating": 0.60},
+          "S3_low": {"range": [13.0, 15.9], "rating": 0.60},
           "S3_high": {"range": [30.1, 35.0], "rating": 0.60},
-          "N1_low": {"range": [13.0, 15.9], "rating": 0.40},
           "N2_low": {"range": [null, 12.9], "rating": 0.25},
           "N2_high": {"range": [35.1, null], "rating": 0.25}
         },
@@ -203,13 +201,13 @@
           "N1": {"range": [11.1, null], "rating": 0.40}
         },
         "mean_relative_humidity_driest_month_pct": {
-          "S1_0": {"range": [45.0, 60.0], "rating": 1.0},
-          "S1_1": {"range": [30.0, 44.9], "rating": 0.95},
-          "S1_2": {"range": [60.1, 80.0], "rating": 0.95},
-          "S2_low": {"range": [24.0, 29.9], "rating": 0.85},
+          "S1_0": {"range": [30.0, 60.0], "rating": 1.0},
+          "S1_1_low": {"range": [24.0, 29.9], "rating": 0.95},
+          "S1_1_high": {"range": [60.1, 80.0], "rating": 0.95},
+          "S2_low": {"range": [20.0, 23.9], "rating": 0.85},
           "S2_high": {"range": [80.1, 90.0], "rating": 0.85},
-          "S3_high": {"range": [90.1, null], "rating": 0.60},
-          "N1": {"range": [null, 23.9], "rating": 0.40}
+          "S3_low": {"range": [null, 19.9], "rating": 0.60},
+          "S3_high": {"range": [90.1, null], "rating": 0.60}
         }
       }
     }
@@ -246,7 +244,7 @@
     "flooding": {
       "S1_0": {"values": ["Fo"], "rating": 1.0},
       "S3": {"values": ["F1"], "rating": 0.60},
-      "N2": {"values": ["F2+"], "rating": 0.25}
+      "N2": {"values": ["F2+", "F2"], "rating": 0.25}
     },
     "drainage": {
       "S1_0": {"values": ["good"], "rating": 1.0},
